@@ -1,0 +1,2 @@
+2024-12-14 08:18:26.498  WARN [cnt-mobile-service,,] 17324 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=8h42m21s463ms4µs200ns).
+2024-12-14 23:56:29.359  WARN [cnt-mobile-service,,] 17324 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=15h38m2s902ms473µs700ns).

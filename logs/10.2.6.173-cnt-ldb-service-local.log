@@ -1,0 +1,5 @@
+2025-09-09 13:48:04.363  INFO [cnt-mobile-service,,] 16480 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-09 13:48:04.392  INFO [cnt-mobile-service,,] 16480 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-09 13:48:04.419  INFO [cnt-mobile-service,,] 16480 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-09 13:48:04.427  INFO [cnt-mobile-service,,] 16480 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown initiated...
+2025-09-09 13:48:04.435  INFO [cnt-mobile-service,,] 16480 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown completed.

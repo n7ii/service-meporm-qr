@@ -1,0 +1,5 @@
+2024-12-03 08:09:18.196  INFO [cnt-ldb-service,,] 15264 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2024-12-03 08:09:18.204  INFO [cnt-ldb-service,,] 15264 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2024-12-03 08:09:18.214  INFO [cnt-ldb-service,,] 15264 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2024-12-03 08:09:18.218  INFO [cnt-ldb-service,,] 15264 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown initiated...
+2024-12-03 08:09:18.226  INFO [cnt-ldb-service,,] 15264 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown completed.

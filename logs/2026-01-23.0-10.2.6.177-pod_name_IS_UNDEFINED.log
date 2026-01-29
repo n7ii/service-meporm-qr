@@ -1,0 +1,96 @@
+2026-01-23 00:15:56.024  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m8s118ms).
+2026-01-23 00:46:35.077  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m8s857ms).
+2026-01-23 01:03:47.149  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m7s590ms).
+2026-01-23 01:20:25.493  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m8s340ms).
+2026-01-23 01:53:05.665  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=15m27s727ms).
+2026-01-23 02:10:41.351  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m1s440ms).
+2026-01-23 02:26:49.469  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m8s118ms).
+2026-01-23 02:45:11.625  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=3m21s967ms).
+2026-01-23 03:02:24.116  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m8s432ms).
+2026-01-23 03:19:01.966  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m7s845ms).
+2026-01-23 03:51:19.503  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m8s588ms).
+2026-01-23 04:08:46.845  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=15m57s330ms).
+2026-01-23 04:43:42.298  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m7s966ms).
+2026-01-23 05:19:32.742  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m7s927ms).
+2026-01-23 05:38:45.096  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=2m33s424ms).
+2026-01-23 05:55:57.960  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m7s926ms).
+2026-01-23 06:12:36.509  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m8s541ms).
+2026-01-23 06:48:03.652  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=15m30s815ms).
+2026-01-23 07:05:06.412  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=15m58s145ms).
+2026-01-23 07:38:26.469  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=15m37s595ms).
+2026-01-23 07:55:04.267  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m7s789ms).
+2026-01-23 08:08:06.678  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=12m32s409ms).
+2026-01-23 10:06:50.857  INFO [MOBILE_BANKING_APP,6ec9354dd8b4d925,6ec9354dd8b4d925] 77782 --- [http-nio-0.0.0.0-8081-exec-5] c.l.a.m.controller.QRController          : GET /api/v1/qr/customer/exists?userName=0000000040
+2026-01-23 10:06:50.860 DEBUG [MOBILE_BANKING_APP,6ec9354dd8b4d925,6ec9354dd8b4d925] 77782 --- [http-nio-0.0.0.0-8081-exec-5] c.l.a.m.services.Impl.QRServiceImpl      : Checking if customer exists with username: 0000000040
+2026-01-23 10:06:50.863  INFO [MOBILE_BANKING_APP,6ec9354dd8b4d925,6ec9354dd8b4d925] 77782 --- [http-nio-0.0.0.0-8081-exec-5] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = {
+  "header" : {
+    "timestamp" : "01-23-2026 10:06:50",
+    "code" : "0000",
+    "message" : "Successfully",
+    "status" : "01",
+    "traceId" : "6ec9354dd8b4d925"
+  },
+  "body" : {
+    "exists" : true,
+    "userName" : "0000000040"
+  }
+}
+2026-01-23 10:09:22.338  INFO [MOBILE_BANKING_APP,1c21beabee257b71,1c21beabee257b71] 77782 --- [http-nio-0.0.0.0-8081-exec-7] c.l.a.m.controller.QRController          : GET /api/v1/qr/customer/exists?userName=0000000042
+2026-01-23 10:09:22.341 DEBUG [MOBILE_BANKING_APP,1c21beabee257b71,1c21beabee257b71] 77782 --- [http-nio-0.0.0.0-8081-exec-7] c.l.a.m.services.Impl.QRServiceImpl      : Checking if customer exists with username: 0000000042
+2026-01-23 10:09:22.345  INFO [MOBILE_BANKING_APP,1c21beabee257b71,1c21beabee257b71] 77782 --- [http-nio-0.0.0.0-8081-exec-7] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = {
+  "header" : {
+    "timestamp" : "01-23-2026 10:09:22",
+    "code" : "0000",
+    "message" : "Successfully",
+    "status" : "01",
+    "traceId" : "1c21beabee257b71"
+  },
+  "body" : {
+    "exists" : false,
+    "userName" : "0000000042"
+  }
+}
+2026-01-23 10:09:27.863  INFO [MOBILE_BANKING_APP,104c281fac935bff,104c281fac935bff] 77782 --- [http-nio-0.0.0.0-8081-exec-8] c.l.a.m.controller.QRController          : GET /api/v1/qr/customer/exists?userName=0000000041
+2026-01-23 10:09:27.866 DEBUG [MOBILE_BANKING_APP,104c281fac935bff,104c281fac935bff] 77782 --- [http-nio-0.0.0.0-8081-exec-8] c.l.a.m.services.Impl.QRServiceImpl      : Checking if customer exists with username: 0000000041
+2026-01-23 10:09:27.869  INFO [MOBILE_BANKING_APP,104c281fac935bff,104c281fac935bff] 77782 --- [http-nio-0.0.0.0-8081-exec-8] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = {
+  "header" : {
+    "timestamp" : "01-23-2026 10:09:27",
+    "code" : "0000",
+    "message" : "Successfully",
+    "status" : "01",
+    "traceId" : "104c281fac935bff"
+  },
+  "body" : {
+    "exists" : false,
+    "userName" : "0000000041"
+  }
+}
+2026-01-23 11:16:30.191  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=3m47s775ms).
+2026-01-23 11:45:45.908  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=15m37s284ms).
+2026-01-23 12:04:52.187  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m2s271ms).
+2026-01-23 12:35:22.797  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m448ms).
+2026-01-23 13:23:10.557  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m8s974ms).
+2026-01-23 13:36:30.740  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=10m36s908ms).
+2026-01-23 14:28:29.175  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=7m49s474ms).
+2026-01-23 15:29:59.008  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=12m59s565ms).
+2026-01-23 16:42:07.437  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m7s963ms).
+2026-01-23 17:16:32.394  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m7s737ms).
+2026-01-23 17:34:35.772  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=15m28s251ms).
+2026-01-23 17:52:13.988  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=1m34s287ms).
+2026-01-23 18:09:16.996  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=15m33s2ms).
+2026-01-23 18:26:24.480  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m3s162ms).
+2026-01-23 18:42:52.148  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=15m57s658ms).
+2026-01-23 19:11:05.226  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=10m328ms).
+2026-01-23 19:28:17.166  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m8s196ms).
+2026-01-23 19:54:17.789  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=11m468ms).
+2026-01-23 20:11:28.875  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m7s76ms).
+2026-01-23 20:28:06.914  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m8s28ms).
+2026-01-23 20:55:22.205  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=5m37s402ms).
+2026-01-23 21:13:08.467  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m7s726ms).
+2026-01-23 21:30:50.843  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m8s96ms).
+2026-01-23 21:56:05.863  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=10m44s844ms).
+2026-01-23 22:18:10.338  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m8s728ms).
+2026-01-23 22:49:53.377  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m8s735ms).
+2026-01-23 23:05:50.283  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=15m56s907ms).
+2026-01-23 23:22:28.367  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m8s80ms).
+2026-01-23 23:53:06.630  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m8s95ms).

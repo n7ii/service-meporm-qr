@@ -1,0 +1,93 @@
+2025-09-08 12:53:10.752  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Starting CntMobileServiceApplication using Java 17.0.10 on HQ-ITDEV2024-02-PC with PID 16480 (C:\Users\apb\Desktop\API\2. Cross Bank\1.1. Mobile Service\target\classes started by apb in C:\Users\apb\Desktop\API\2. Cross Bank\1.1. Mobile Service)
+2025-09-08 12:53:10.753 DEBUG [cnt-mobile-service,,] 16480 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Running with Spring Boot v2.7.17, Spring v5.3.30
+2025-09-08 12:53:10.754  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : The following 1 profile is active: "dev"
+2025-09-08 12:53:10.792  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in C:\Users\apb\.m2\repository\com\sun\xml\bind\jaxb-core\2.3.0.1\jaxb-core-2.3.0.1.jar referenced one or more files that do not exist: file:/C:/Users/apb/.m2/repository/com/sun/xml/bind/jaxb-core/2.3.0.1/jaxb-api.jar
+2025-09-08 12:53:10.792  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in C:\Users\apb\.m2\repository\com\sun\xml\bind\jaxb-impl\2.3.1\jaxb-impl-2.3.1.jar referenced one or more files that do not exist: file:/C:/Users/apb/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/jaxb-runtime-2.3.1.jar,file:/C:/Users/apb/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/txw2-2.3.1.jar,file:/C:/Users/apb/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/istack-commons-runtime-3.0.7.jar,file:/C:/Users/apb/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/stax-ex-1.8.jar,file:/C:/Users/apb/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/FastInfoset-1.2.15.jar,file:/C:/Users/apb/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/javax.activation-api-1.2.0.jar
+2025-09-08 12:53:10.792  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-09-08 12:53:10.792  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-09-08 12:53:11.967  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-08 12:53:11.981  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 9 ms. Found 0 JPA repository interfaces.
+2025-09-08 12:53:12.214  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=447d5027-2530-3fd6-ab9f-1553204b82ee
+2025-09-08 12:53:12.911  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 3031 (http)
+2025-09-08 12:53:12.918  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-08 12:53:12.918  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2025-09-08 12:53:12.982  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] .c.C.[.[.[/api/v2/mbk/mobile/cross/bank] : Initializing Spring embedded WebApplicationContext
+2025-09-08 12:53:12.982  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2189 ms
+2025-09-08 12:53:13.466  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-08 12:53:13.502  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.15.Final
+2025-09-08 12:53:13.598  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2025-09-08 12:53:13.667  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Starting...
+2025-09-08 12:53:13.719  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Start completed.
+2025-09-08 12:53:13.733  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MariaDBDialect
+2025-09-08 12:53:13.952  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-09-08 12:53:13.958  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-08 12:53:14.522  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint(s) beneath base path '/actuator'
+2025-09-08 12:53:15.001  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-09-08 12:53:15.490  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@704d40c5, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@a67d8a0, org.springframework.security.web.context.SecurityContextPersistenceFilter@63f18b48, org.springframework.security.web.header.HeaderWriterFilter@3b67bc1d, org.springframework.web.filter.CorsFilter@734f9857, org.springframework.security.web.authentication.logout.LogoutFilter@3ad6aeb0, org.springframework.security.oauth2.provider.authentication.OAuth2AuthenticationProcessingFilter@4af017e5, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@15397be3, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@140c318c, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@40b1f47f, org.springframework.security.web.session.SessionManagementFilter@3c14fd4e, org.springframework.security.web.access.ExceptionTranslationFilter@504015e9, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@43ac273e]
+2025-09-08 12:53:15.494  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@58216b49, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@469c02ab, org.springframework.security.web.context.SecurityContextPersistenceFilter@58c992a0, org.springframework.security.web.header.HeaderWriterFilter@2358e17f, org.springframework.security.web.authentication.logout.LogoutFilter@417319e8, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1d72238b, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@79457a43, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@35d011d4, org.springframework.security.web.session.SessionManagementFilter@859aec, org.springframework.security.web.access.ExceptionTranslationFilter@ed974f6, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@3036b4fe]
+2025-09-08 12:53:15.659  WARN [cnt-mobile-service,,] 16480 --- [restartedMain] s.o.SpringCloudSecurityAutoConfiguration : All Spring Cloud Security modules and starters are deprecated. They will be moved to individual projects in the next major release.
+2025-09-08 12:53:15.750  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 3031 (http) with context path '/api/v2/mbk/mobile/cross/bank'
+2025-09-08 12:53:15.945  INFO [cnt-mobile-service,,] 16480 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Started CntMobileServiceApplication in 5.635 seconds (JVM running for 6.276)
+2025-09-08 12:53:16.263  INFO [cnt-mobile-service,,] 16480 --- [RMI TCP Connection(1)-10.2.6.170] .c.C.[.[.[/api/v2/mbk/mobile/cross/bank] : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-08 12:53:16.263  INFO [cnt-mobile-service,,] 16480 --- [RMI TCP Connection(1)-10.2.6.170] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-08 12:53:16.265  INFO [cnt-mobile-service,,] 16480 --- [RMI TCP Connection(1)-10.2.6.170] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-09-08 17:04:13.695  WARN [cnt-mobile-service,,] 16480 --- [SpringBootJPAHikariCP connection adder] o.m.jdbc.message.server.ErrorPacket      : Error: 1927-HY000: Lost connection to backend server: network error (DB_UAT_MB01: 111, Connection refused)
+2025-09-08 17:04:13.735 ERROR [cnt-mobile-service,,] 16480 --- [SpringBootJPAHikariCP connection adder] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Error thrown while acquiring connection from data source
+
+java.sql.SQLException: (conn=34591285) Lost connection to backend server: network error (DB_UAT_MB01: 111, Connection refused)
+	at org.mariadb.jdbc.export.ExceptionFactory.createException(ExceptionFactory.java:297)
+	at org.mariadb.jdbc.export.ExceptionFactory.create(ExceptionFactory.java:368)
+	at org.mariadb.jdbc.message.ClientMessage.readPacket(ClientMessage.java:137)
+	at org.mariadb.jdbc.client.impl.StandardClient.readPacket(StandardClient.java:833)
+	at org.mariadb.jdbc.client.impl.StandardClient.readResults(StandardClient.java:772)
+	at org.mariadb.jdbc.client.impl.StandardClient.readResponse(StandardClient.java:691)
+	at org.mariadb.jdbc.client.impl.StandardClient.execute(StandardClient.java:634)
+	at org.mariadb.jdbc.Statement.executeInternal(Statement.java:935)
+	at org.mariadb.jdbc.Statement.execute(Statement.java:1061)
+	at org.mariadb.jdbc.Statement.execute(Statement.java:452)
+	at com.zaxxer.hikari.pool.PoolBase.executeSql(PoolBase.java:583)
+	at com.zaxxer.hikari.pool.PoolBase.setupConnection(PoolBase.java:430)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:369)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:206)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:476)
+	at com.zaxxer.hikari.pool.HikariPool.access$100(HikariPool.java:71)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:726)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:712)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+2025-09-08 17:04:14.005  WARN [cnt-mobile-service,,] 16480 --- [SpringBootJPAHikariCP connection adder] o.m.jdbc.message.server.ErrorPacket      : Error: 1927-HY000: Lost connection to backend server: network error (DB_UAT_MB01: 111, Connection refused)
+2025-09-08 17:04:14.006 ERROR [cnt-mobile-service,,] 16480 --- [SpringBootJPAHikariCP connection adder] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Error thrown while acquiring connection from data source
+
+java.sql.SQLException: (conn=34591301) Lost connection to backend server: network error (DB_UAT_MB01: 111, Connection refused)
+	at org.mariadb.jdbc.export.ExceptionFactory.createException(ExceptionFactory.java:297)
+	at org.mariadb.jdbc.export.ExceptionFactory.create(ExceptionFactory.java:368)
+	at org.mariadb.jdbc.message.ClientMessage.readPacket(ClientMessage.java:137)
+	at org.mariadb.jdbc.client.impl.StandardClient.readPacket(StandardClient.java:833)
+	at org.mariadb.jdbc.client.impl.StandardClient.readResults(StandardClient.java:772)
+	at org.mariadb.jdbc.client.impl.StandardClient.readResponse(StandardClient.java:691)
+	at org.mariadb.jdbc.client.impl.StandardClient.execute(StandardClient.java:634)
+	at org.mariadb.jdbc.Statement.executeInternal(Statement.java:935)
+	at org.mariadb.jdbc.Statement.execute(Statement.java:1061)
+	at org.mariadb.jdbc.Statement.execute(Statement.java:452)
+	at com.zaxxer.hikari.pool.PoolBase.executeSql(PoolBase.java:583)
+	at com.zaxxer.hikari.pool.PoolBase.setupConnection(PoolBase.java:430)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:369)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:206)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:476)
+	at com.zaxxer.hikari.pool.HikariPool.access$100(HikariPool.java:71)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:726)
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:712)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+2025-09-08 17:04:14.393  WARN [cnt-mobile-service,,] 16480 --- [SpringBootJPAHikariCP connection adder] o.m.jdbc.message.server.ErrorPacket      : Error: 1815-HY000: Internal error: Session creation failed
+2025-09-08 17:04:14.971  WARN [cnt-mobile-service,,] 16480 --- [SpringBootJPAHikariCP connection adder] o.m.jdbc.message.server.ErrorPacket      : Error: 1815-HY000: Internal error: Session creation failed
+2025-09-08 17:04:15.832  WARN [cnt-mobile-service,,] 16480 --- [SpringBootJPAHikariCP connection adder] o.m.jdbc.message.server.ErrorPacket      : Error: 1815-HY000: Internal error: Session creation failed
+2025-09-08 17:04:17.112  WARN [cnt-mobile-service,,] 16480 --- [SpringBootJPAHikariCP connection adder] o.m.jdbc.message.server.ErrorPacket      : Error: 1815-HY000: Internal error: Session creation failed
+2025-09-08 17:04:19.019  WARN [cnt-mobile-service,,] 16480 --- [SpringBootJPAHikariCP connection adder] o.m.jdbc.message.server.ErrorPacket      : Error: 1815-HY000: Internal error: Session creation failed
+2025-09-08 17:04:21.870  WARN [cnt-mobile-service,,] 16480 --- [SpringBootJPAHikariCP connection adder] o.m.jdbc.message.server.ErrorPacket      : Error: 1815-HY000: Internal error: Session creation failed

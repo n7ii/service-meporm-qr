@@ -1,0 +1,321 @@
+2025-07-15 09:42:12.980  INFO [cnt-mobile-service,,] 72768 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-07-15 09:42:12.993  INFO [cnt-mobile-service,,] 72768 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-07-15 09:42:13.001  INFO [cnt-mobile-service,,] 72768 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-15 09:42:13.003  INFO [cnt-mobile-service,,] 72768 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown initiated...
+2025-07-15 09:42:13.009  INFO [cnt-mobile-service,,] 72768 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown completed.
+2025-07-15 09:42:15.681  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Starting CntMobileServiceApplication using Java 17.0.10 on HQ-ITDEV2024-02-PC with PID 12336 (C:\Users\apb\Desktop\API\2. Cross Bank\1.1. Mobile Service\target\classes started by apb in C:\Users\apb\Desktop\API\2. Cross Bank\1.1. Mobile Service)
+2025-07-15 09:42:15.681 DEBUG [cnt-mobile-service,,] 12336 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Running with Spring Boot v2.7.17, Spring v5.3.30
+2025-07-15 09:42:15.681  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : The following 1 profile is active: "dev"
+2025-07-15 09:42:15.706  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in C:\Users\apb\.m2\repository\com\sun\xml\bind\jaxb-core\2.3.0.1\jaxb-core-2.3.0.1.jar referenced one or more files that do not exist: file:/C:/Users/apb/.m2/repository/com/sun/xml/bind/jaxb-core/2.3.0.1/jaxb-api.jar
+2025-07-15 09:42:15.706  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in C:\Users\apb\.m2\repository\com\sun\xml\bind\jaxb-impl\2.3.1\jaxb-impl-2.3.1.jar referenced one or more files that do not exist: file:/C:/Users/apb/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/jaxb-runtime-2.3.1.jar,file:/C:/Users/apb/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/txw2-2.3.1.jar,file:/C:/Users/apb/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/istack-commons-runtime-3.0.7.jar,file:/C:/Users/apb/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/stax-ex-1.8.jar,file:/C:/Users/apb/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/FastInfoset-1.2.15.jar,file:/C:/Users/apb/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/javax.activation-api-1.2.0.jar
+2025-07-15 09:42:15.706  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-07-15 09:42:15.706  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-07-15 09:42:16.425  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-15 09:42:16.439  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 8 ms. Found 0 JPA repository interfaces.
+2025-07-15 09:42:16.634  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=447d5027-2530-3fd6-ab9f-1553204b82ee
+2025-07-15 09:42:17.132  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 3031 (http)
+2025-07-15 09:42:17.136  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-07-15 09:42:17.137  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2025-07-15 09:42:17.185  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] c.c.C.[.[.[/api/v2/cs/mobile/cross/bank] : Initializing Spring embedded WebApplicationContext
+2025-07-15 09:42:17.186  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1480 ms
+2025-07-15 09:42:17.708  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-15 09:42:17.735  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.15.Final
+2025-07-15 09:42:17.824  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2025-07-15 09:42:17.885  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Starting...
+2025-07-15 09:42:17.926  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Start completed.
+2025-07-15 09:42:17.938  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MariaDBDialect
+2025-07-15 09:42:18.178  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-07-15 09:42:18.184  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-15 09:42:18.653  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint(s) beneath base path '/actuator'
+2025-07-15 09:42:18.951  WARN [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-07-15 09:42:19.325  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@7f80735b, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@171824ec, org.springframework.security.web.context.SecurityContextPersistenceFilter@4ae8c4b1, org.springframework.security.web.header.HeaderWriterFilter@785b9e0e, org.springframework.web.filter.CorsFilter@3504c546, org.springframework.security.web.authentication.logout.LogoutFilter@637ea3ec, org.springframework.security.oauth2.provider.authentication.OAuth2AuthenticationProcessingFilter@71f70e15, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@28a1f115, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@2f9c9d08, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@7e1a9c4a, org.springframework.security.web.session.SessionManagementFilter@5f066a90, org.springframework.security.web.access.ExceptionTranslationFilter@536a2d19, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@5b728272]
+2025-07-15 09:42:19.328  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@cb3efbd, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@57a11a9d, org.springframework.security.web.context.SecurityContextPersistenceFilter@3723832, org.springframework.security.web.header.HeaderWriterFilter@70f17c04, org.springframework.security.web.authentication.logout.LogoutFilter@67483951, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@12f9e22f, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6913bd28, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@77d8f4e1, org.springframework.security.web.session.SessionManagementFilter@eb25a96, org.springframework.security.web.access.ExceptionTranslationFilter@4bdb4823, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@506f25c3]
+2025-07-15 09:42:19.525  WARN [cnt-mobile-service,,] 12336 --- [restartedMain] s.o.SpringCloudSecurityAutoConfiguration : All Spring Cloud Security modules and starters are deprecated. They will be moved to individual projects in the next major release.
+2025-07-15 09:42:19.627  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 3031 (http) with context path '/api/v2/cs/mobile/cross/bank'
+2025-07-15 09:42:19.855  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Started CntMobileServiceApplication in 4.532 seconds (JVM running for 5.017)
+2025-07-15 09:42:19.995  INFO [cnt-mobile-service,,] 12336 --- [RMI TCP Connection(3)-10.2.6.170] c.c.C.[.[.[/api/v2/cs/mobile/cross/bank] : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-07-15 09:42:19.995  INFO [cnt-mobile-service,,] 12336 --- [RMI TCP Connection(3)-10.2.6.170] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-07-15 09:42:19.996  INFO [cnt-mobile-service,,] 12336 --- [RMI TCP Connection(3)-10.2.6.170] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-07-15 09:42:28.985  INFO [cnt-mobile-service,,] 12336 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 61 class path changes (0 additions, 61 deletions, 0 modifications)
+2025-07-15 09:42:28.988  INFO [cnt-mobile-service,,] 12336 --- [Thread-1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-07-15 09:42:29.002  INFO [cnt-mobile-service,,] 12336 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-07-15 09:42:29.003  INFO [cnt-mobile-service,,] 12336 --- [Thread-1] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-07-15 09:42:29.004  INFO [cnt-mobile-service,,] 12336 --- [Thread-1] c.c.C.[.[.[/api/v2/cs/mobile/cross/bank] : Destroying Spring FrameworkServlet 'dispatcherServlet'
+2025-07-15 09:42:29.015  INFO [cnt-mobile-service,,] 12336 --- [Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-15 09:42:29.018  INFO [cnt-mobile-service,,] 12336 --- [Thread-1] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown initiated...
+2025-07-15 09:42:29.026  INFO [cnt-mobile-service,,] 12336 --- [Thread-1] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown completed.
+2025-07-15 09:42:35.356  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Starting CntMobileServiceApplication using Java 17.0.10 on HQ-ITDEV2024-02-PC with PID 12336 (C:\Users\apb\Desktop\API\2. Cross Bank\1.1. Mobile Service\target\classes started by apb in C:\Users\apb\Desktop\API\2. Cross Bank\1.1. Mobile Service)
+2025-07-15 09:42:35.356 DEBUG [cnt-mobile-service,,] 12336 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Running with Spring Boot v2.7.17, Spring v5.3.30
+2025-07-15 09:42:35.356  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : The following 1 profile is active: "dev"
+2025-07-15 09:42:35.618  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-15 09:42:35.619  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 0 ms. Found 0 JPA repository interfaces.
+2025-07-15 09:42:35.677  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=c47beb1c-74d8-3296-8f96-7010b5b4d60f
+2025-07-15 09:42:35.783  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 3031 (http)
+2025-07-15 09:42:35.784  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-07-15 09:42:35.784  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2025-07-15 09:42:35.800  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] c.c.C.[.[.[/api/v2/cs/mobile/cross/bank] : Initializing Spring embedded WebApplicationContext
+2025-07-15 09:42:35.801  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 443 ms
+2025-07-15 09:42:36.057  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-15 09:42:36.061  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Starting...
+2025-07-15 09:42:36.068  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Start completed.
+2025-07-15 09:42:36.068  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MariaDBDialect
+2025-07-15 09:42:36.191  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-07-15 09:42:36.191  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-15 09:42:36.383  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint(s) beneath base path '/actuator'
+2025-07-15 09:42:36.549  WARN [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-07-15 09:42:36.684  WARN [cnt-mobile-service,,] 12336 --- [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: a4c5c3db-31ef-4928-804b-520158d518f9
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-07-15 09:42:36.736  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@4f3f894, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@77fcb24, org.springframework.security.web.context.SecurityContextPersistenceFilter@3893cc41, org.springframework.security.web.header.HeaderWriterFilter@227fcc7f, org.springframework.web.filter.CorsFilter@6267dfee, org.springframework.security.web.csrf.CsrfFilter@1079afd1, org.springframework.security.web.authentication.logout.LogoutFilter@4f345895, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@231a64ab, org.springframework.security.web.authentication.ui.DefaultLoginPageGeneratingFilter@48353539, org.springframework.security.web.authentication.ui.DefaultLogoutPageGeneratingFilter@2df5e818, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@762706b0, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@594ba9af, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@1653939b, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@36d9926a, org.springframework.security.web.session.SessionManagementFilter@d041a7b, org.springframework.security.web.access.ExceptionTranslationFilter@11f1be0d, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@2227d475]
+2025-07-15 09:42:36.927  WARN [cnt-mobile-service,,] 12336 --- [restartedMain] s.o.SpringCloudSecurityAutoConfiguration : All Spring Cloud Security modules and starters are deprecated. They will be moved to individual projects in the next major release.
+2025-07-15 09:42:36.996  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 3031 (http) with context path '/api/v2/cs/mobile/cross/bank'
+2025-07-15 09:42:37.103  WARN [cnt-mobile-service,,] 12336 --- [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'documentationPluginsBootstrapper'; nested exception is java.lang.NullPointerException: Cannot invoke "org.springframework.web.servlet.mvc.condition.PatternsRequestCondition.getPatterns()" because "this.condition" is null
+2025-07-15 09:42:37.105  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-15 09:42:37.106  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown initiated...
+2025-07-15 09:42:37.113  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown completed.
+2025-07-15 09:42:37.124  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-07-15 09:42:37.132  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] ConditionEvaluationReportLoggingListener : 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2025-07-15 09:42:37.135 ERROR [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.context.ApplicationContextException: Failed to start bean 'documentationPluginsBootstrapper'; nested exception is java.lang.NullPointerException: Cannot invoke "org.springframework.web.servlet.mvc.condition.PatternsRequestCondition.getPatterns()" because "this.condition" is null
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStart(DefaultLifecycleProcessor.java:182)
+	at org.springframework.context.support.DefaultLifecycleProcessor.access$200(DefaultLifecycleProcessor.java:54)
+	at org.springframework.context.support.DefaultLifecycleProcessor$LifecycleGroup.start(DefaultLifecycleProcessor.java:357)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at org.springframework.context.support.DefaultLifecycleProcessor.startBeans(DefaultLifecycleProcessor.java:156)
+	at org.springframework.context.support.DefaultLifecycleProcessor.onRefresh(DefaultLifecycleProcessor.java:124)
+	at org.springframework.context.support.AbstractApplicationContext.finishRefresh(AbstractApplicationContext.java:938)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:586)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:147)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:732)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:409)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:308)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1300)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1289)
+	at com.la.apb.mobileservice.CntMobileServiceApplication.main(CntMobileServiceApplication.java:10)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+Caused by: java.lang.NullPointerException: Cannot invoke "org.springframework.web.servlet.mvc.condition.PatternsRequestCondition.getPatterns()" because "this.condition" is null
+	at springfox.documentation.spring.web.WebMvcPatternsRequestConditionWrapper.getPatterns(WebMvcPatternsRequestConditionWrapper.java:56)
+	at springfox.documentation.RequestHandler.sortedPaths(RequestHandler.java:113)
+	at springfox.documentation.spi.service.contexts.Orderings.lambda$byPatternsCondition$3(Orderings.java:89)
+	at java.base/java.util.Comparator.lambda$comparing$77a9974f$1(Comparator.java:473)
+	at java.base/java.util.TimSort.countRunAndMakeAscending(TimSort.java:355)
+	at java.base/java.util.TimSort.sort(TimSort.java:220)
+	at java.base/java.util.Arrays.sort(Arrays.java:1307)
+	at java.base/java.util.ArrayList.sort(ArrayList.java:1721)
+	at java.base/java.util.stream.SortedOps$RefSortingSink.end(SortedOps.java:392)
+	at java.base/java.util.stream.Sink$ChainedReference.end(Sink.java:258)
+	at java.base/java.util.stream.Sink$ChainedReference.end(Sink.java:258)
+	at java.base/java.util.stream.Sink$ChainedReference.end(Sink.java:258)
+	at java.base/java.util.stream.Sink$ChainedReference.end(Sink.java:258)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:510)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+	at springfox.documentation.spring.web.plugins.WebMvcRequestHandlerProvider.requestHandlers(WebMvcRequestHandlerProvider.java:81)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+	at springfox.documentation.spring.web.plugins.AbstractDocumentationPluginsBootstrapper.withDefaults(AbstractDocumentationPluginsBootstrapper.java:107)
+	at springfox.documentation.spring.web.plugins.AbstractDocumentationPluginsBootstrapper.buildContext(AbstractDocumentationPluginsBootstrapper.java:91)
+	at springfox.documentation.spring.web.plugins.AbstractDocumentationPluginsBootstrapper.bootstrapDocumentationPlugins(AbstractDocumentationPluginsBootstrapper.java:82)
+	at springfox.documentation.spring.web.plugins.DocumentationPluginsBootstrapper.start(DocumentationPluginsBootstrapper.java:100)
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStart(DefaultLifecycleProcessor.java:179)
+	... 19 common frames omitted
+
+2025-07-15 09:42:39.266  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Starting CntMobileServiceApplication using Java 17.0.10 on HQ-ITDEV2024-02-PC with PID 12336 (C:\Users\apb\Desktop\API\2. Cross Bank\1.1. Mobile Service\target\classes started by apb in C:\Users\apb\Desktop\API\2. Cross Bank\1.1. Mobile Service)
+2025-07-15 09:42:39.266 DEBUG [cnt-mobile-service,,] 12336 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Running with Spring Boot v2.7.17, Spring v5.3.30
+2025-07-15 09:42:39.266  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : The following 1 profile is active: "dev"
+2025-07-15 09:42:39.625  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-15 09:42:39.631  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 6 ms. Found 0 JPA repository interfaces.
+2025-07-15 09:42:39.689  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=447d5027-2530-3fd6-ab9f-1553204b82ee
+2025-07-15 09:42:39.804  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 3031 (http)
+2025-07-15 09:42:39.805  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-07-15 09:42:39.806  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2025-07-15 09:42:39.831  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] c.c.C.[.[.[/api/v2/cs/mobile/cross/bank] : Initializing Spring embedded WebApplicationContext
+2025-07-15 09:42:39.831  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 563 ms
+2025-07-15 09:42:40.107  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-15 09:42:40.110  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Starting...
+2025-07-15 09:42:40.118  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Start completed.
+2025-07-15 09:42:40.119  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MariaDBDialect
+2025-07-15 09:42:40.230  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-07-15 09:42:40.230  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-15 09:42:40.488  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint(s) beneath base path '/actuator'
+2025-07-15 09:42:40.698  WARN [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-07-15 09:42:40.893  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@329e5c4d, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@564b44df, org.springframework.security.web.context.SecurityContextPersistenceFilter@d62b229, org.springframework.security.web.header.HeaderWriterFilter@337a6275, org.springframework.web.filter.CorsFilter@e687d6f, org.springframework.security.web.authentication.logout.LogoutFilter@7a223c66, org.springframework.security.oauth2.provider.authentication.OAuth2AuthenticationProcessingFilter@31c20b71, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@3a923f63, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@1440fd, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@7985484e, org.springframework.security.web.session.SessionManagementFilter@76251792, org.springframework.security.web.access.ExceptionTranslationFilter@361899af, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@545e9bd1]
+2025-07-15 09:42:40.895  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@1d205941, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@23630727, org.springframework.security.web.context.SecurityContextPersistenceFilter@63431413, org.springframework.security.web.header.HeaderWriterFilter@5ab2caa6, org.springframework.security.web.authentication.logout.LogoutFilter@5f76f13f, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@5d30dc14, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@111bcaee, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@3340d4ed, org.springframework.security.web.session.SessionManagementFilter@29d38262, org.springframework.security.web.access.ExceptionTranslationFilter@2b82b9e6, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@73868106]
+2025-07-15 09:42:41.066  WARN [cnt-mobile-service,,] 12336 --- [restartedMain] s.o.SpringCloudSecurityAutoConfiguration : All Spring Cloud Security modules and starters are deprecated. They will be moved to individual projects in the next major release.
+2025-07-15 09:42:41.142  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 3031 (http) with context path '/api/v2/cs/mobile/cross/bank'
+2025-07-15 09:42:41.290  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Started CntMobileServiceApplication in 2.283 seconds (JVM running for 26.452)
+2025-07-15 09:42:41.293  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-07-15 09:43:35.612  INFO [cnt-mobile-service,,] 12336 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 61 class path changes (0 additions, 61 deletions, 0 modifications)
+2025-07-15 09:43:35.613  INFO [cnt-mobile-service,,] 12336 --- [Thread-7] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-07-15 09:43:35.622  INFO [cnt-mobile-service,,] 12336 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-07-15 09:43:35.622  INFO [cnt-mobile-service,,] 12336 --- [Thread-7] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-07-15 09:43:35.628  INFO [cnt-mobile-service,,] 12336 --- [Thread-7] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-15 09:43:35.629  INFO [cnt-mobile-service,,] 12336 --- [Thread-7] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown initiated...
+2025-07-15 09:43:35.636  INFO [cnt-mobile-service,,] 12336 --- [Thread-7] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown completed.
+2025-07-15 09:43:41.804  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Starting CntMobileServiceApplication using Java 17.0.10 on HQ-ITDEV2024-02-PC with PID 12336 (C:\Users\apb\Desktop\API\2. Cross Bank\1.1. Mobile Service\target\classes started by apb in C:\Users\apb\Desktop\API\2. Cross Bank\1.1. Mobile Service)
+2025-07-15 09:43:41.805 DEBUG [cnt-mobile-service,,] 12336 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Running with Spring Boot v2.7.17, Spring v5.3.30
+2025-07-15 09:43:41.805  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : The following 1 profile is active: "dev"
+2025-07-15 09:43:42.072  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-15 09:43:42.073  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 0 ms. Found 0 JPA repository interfaces.
+2025-07-15 09:43:42.140  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=c47beb1c-74d8-3296-8f96-7010b5b4d60f
+2025-07-15 09:43:42.239  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 3031 (http)
+2025-07-15 09:43:42.240  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-07-15 09:43:42.240  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2025-07-15 09:43:42.256  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] c.c.C.[.[.[/api/v2/cs/mobile/cross/bank] : Initializing Spring embedded WebApplicationContext
+2025-07-15 09:43:42.257  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 451 ms
+2025-07-15 09:43:42.521  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-15 09:43:42.524  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Starting...
+2025-07-15 09:43:42.535  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Start completed.
+2025-07-15 09:43:42.535  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MariaDBDialect
+2025-07-15 09:43:42.651  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-07-15 09:43:42.651  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-15 09:43:42.828  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint(s) beneath base path '/actuator'
+2025-07-15 09:43:43.014  WARN [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-07-15 09:43:43.139  WARN [cnt-mobile-service,,] 12336 --- [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 1a8f57ef-8048-46a8-89f0-fcccec49665a
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-07-15 09:43:43.167  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@14630e4e, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@78a2bba2, org.springframework.security.web.context.SecurityContextPersistenceFilter@7be9e663, org.springframework.security.web.header.HeaderWriterFilter@4f1b6ff0, org.springframework.web.filter.CorsFilter@24339826, org.springframework.security.web.csrf.CsrfFilter@25a832f5, org.springframework.security.web.authentication.logout.LogoutFilter@69837ae9, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@21638fed, org.springframework.security.web.authentication.ui.DefaultLoginPageGeneratingFilter@560b8a1a, org.springframework.security.web.authentication.ui.DefaultLogoutPageGeneratingFilter@16f356e1, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@20cad9f9, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@3bf73350, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@ee5c557, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1a6e3b0f, org.springframework.security.web.session.SessionManagementFilter@7b98e1c0, org.springframework.security.web.access.ExceptionTranslationFilter@38c4c79, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@57d6aba4]
+2025-07-15 09:43:43.375  WARN [cnt-mobile-service,,] 12336 --- [restartedMain] s.o.SpringCloudSecurityAutoConfiguration : All Spring Cloud Security modules and starters are deprecated. They will be moved to individual projects in the next major release.
+2025-07-15 09:43:43.443  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 3031 (http) with context path '/api/v2/cs/mobile/cross/bank'
+2025-07-15 09:43:43.567  WARN [cnt-mobile-service,,] 12336 --- [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'documentationPluginsBootstrapper'; nested exception is java.lang.NullPointerException: Cannot invoke "org.springframework.web.servlet.mvc.condition.PatternsRequestCondition.getPatterns()" because "this.condition" is null
+2025-07-15 09:43:43.569  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-15 09:43:43.570  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown initiated...
+2025-07-15 09:43:43.579  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown completed.
+2025-07-15 09:43:43.590  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-07-15 09:43:43.598  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] ConditionEvaluationReportLoggingListener : 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2025-07-15 09:43:43.600 ERROR [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.context.ApplicationContextException: Failed to start bean 'documentationPluginsBootstrapper'; nested exception is java.lang.NullPointerException: Cannot invoke "org.springframework.web.servlet.mvc.condition.PatternsRequestCondition.getPatterns()" because "this.condition" is null
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStart(DefaultLifecycleProcessor.java:182)
+	at org.springframework.context.support.DefaultLifecycleProcessor.access$200(DefaultLifecycleProcessor.java:54)
+	at org.springframework.context.support.DefaultLifecycleProcessor$LifecycleGroup.start(DefaultLifecycleProcessor.java:357)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at org.springframework.context.support.DefaultLifecycleProcessor.startBeans(DefaultLifecycleProcessor.java:156)
+	at org.springframework.context.support.DefaultLifecycleProcessor.onRefresh(DefaultLifecycleProcessor.java:124)
+	at org.springframework.context.support.AbstractApplicationContext.finishRefresh(AbstractApplicationContext.java:938)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:586)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:147)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:732)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:409)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:308)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1300)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1289)
+	at com.la.apb.mobileservice.CntMobileServiceApplication.main(CntMobileServiceApplication.java:10)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+Caused by: java.lang.NullPointerException: Cannot invoke "org.springframework.web.servlet.mvc.condition.PatternsRequestCondition.getPatterns()" because "this.condition" is null
+	at springfox.documentation.spring.web.WebMvcPatternsRequestConditionWrapper.getPatterns(WebMvcPatternsRequestConditionWrapper.java:56)
+	at springfox.documentation.RequestHandler.sortedPaths(RequestHandler.java:113)
+	at springfox.documentation.spi.service.contexts.Orderings.lambda$byPatternsCondition$3(Orderings.java:89)
+	at java.base/java.util.Comparator.lambda$comparing$77a9974f$1(Comparator.java:473)
+	at java.base/java.util.TimSort.countRunAndMakeAscending(TimSort.java:355)
+	at java.base/java.util.TimSort.sort(TimSort.java:220)
+	at java.base/java.util.Arrays.sort(Arrays.java:1307)
+	at java.base/java.util.ArrayList.sort(ArrayList.java:1721)
+	at java.base/java.util.stream.SortedOps$RefSortingSink.end(SortedOps.java:392)
+	at java.base/java.util.stream.Sink$ChainedReference.end(Sink.java:258)
+	at java.base/java.util.stream.Sink$ChainedReference.end(Sink.java:258)
+	at java.base/java.util.stream.Sink$ChainedReference.end(Sink.java:258)
+	at java.base/java.util.stream.Sink$ChainedReference.end(Sink.java:258)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:510)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+	at springfox.documentation.spring.web.plugins.WebMvcRequestHandlerProvider.requestHandlers(WebMvcRequestHandlerProvider.java:81)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+	at springfox.documentation.spring.web.plugins.AbstractDocumentationPluginsBootstrapper.withDefaults(AbstractDocumentationPluginsBootstrapper.java:107)
+	at springfox.documentation.spring.web.plugins.AbstractDocumentationPluginsBootstrapper.buildContext(AbstractDocumentationPluginsBootstrapper.java:91)
+	at springfox.documentation.spring.web.plugins.AbstractDocumentationPluginsBootstrapper.bootstrapDocumentationPlugins(AbstractDocumentationPluginsBootstrapper.java:82)
+	at springfox.documentation.spring.web.plugins.DocumentationPluginsBootstrapper.start(DocumentationPluginsBootstrapper.java:100)
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStart(DefaultLifecycleProcessor.java:179)
+	... 19 common frames omitted
+
+2025-07-15 09:43:45.165  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Starting CntMobileServiceApplication using Java 17.0.10 on HQ-ITDEV2024-02-PC with PID 12336 (C:\Users\apb\Desktop\API\2. Cross Bank\1.1. Mobile Service\target\classes started by apb in C:\Users\apb\Desktop\API\2. Cross Bank\1.1. Mobile Service)
+2025-07-15 09:43:45.165 DEBUG [cnt-mobile-service,,] 12336 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Running with Spring Boot v2.7.17, Spring v5.3.30
+2025-07-15 09:43:45.165  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : The following 1 profile is active: "dev"
+2025-07-15 09:43:45.399  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-15 09:43:45.406  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 6 ms. Found 0 JPA repository interfaces.
+2025-07-15 09:43:45.457  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=447d5027-2530-3fd6-ab9f-1553204b82ee
+2025-07-15 09:43:45.567  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 3031 (http)
+2025-07-15 09:43:45.568  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-07-15 09:43:45.568  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2025-07-15 09:43:45.585  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] c.c.C.[.[.[/api/v2/cs/mobile/cross/bank] : Initializing Spring embedded WebApplicationContext
+2025-07-15 09:43:45.585  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 419 ms
+2025-07-15 09:43:45.895  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-15 09:43:45.897  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Starting...
+2025-07-15 09:43:45.904  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Start completed.
+2025-07-15 09:43:45.905  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MariaDBDialect
+2025-07-15 09:43:46.016  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-07-15 09:43:46.016  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-15 09:43:46.264  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint(s) beneath base path '/actuator'
+2025-07-15 09:43:46.447  WARN [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-07-15 09:43:46.607  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@537c7a08, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@61c2442f, org.springframework.security.web.context.SecurityContextPersistenceFilter@77d3a73f, org.springframework.security.web.header.HeaderWriterFilter@2a5db89e, org.springframework.web.filter.CorsFilter@6387c94e, org.springframework.security.web.authentication.logout.LogoutFilter@74001162, org.springframework.security.oauth2.provider.authentication.OAuth2AuthenticationProcessingFilter@1dad5c0d, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@562b1a24, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@2871e448, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@22984e65, org.springframework.security.web.session.SessionManagementFilter@f9a6271, org.springframework.security.web.access.ExceptionTranslationFilter@7cab862, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@61b3c816]
+2025-07-15 09:43:46.610  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@1ba31c4b, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@f36c7af, org.springframework.security.web.context.SecurityContextPersistenceFilter@36577e46, org.springframework.security.web.header.HeaderWriterFilter@68dfe068, org.springframework.security.web.authentication.logout.LogoutFilter@247be6da, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@15639466, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@228fa02, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@907f31, org.springframework.security.web.session.SessionManagementFilter@29805a1d, org.springframework.security.web.access.ExceptionTranslationFilter@5c0fe301, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@229cb0a1]
+2025-07-15 09:43:46.766  WARN [cnt-mobile-service,,] 12336 --- [restartedMain] s.o.SpringCloudSecurityAutoConfiguration : All Spring Cloud Security modules and starters are deprecated. They will be moved to individual projects in the next major release.
+2025-07-15 09:43:46.816  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 3031 (http) with context path '/api/v2/cs/mobile/cross/bank'
+2025-07-15 09:43:46.950  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Started CntMobileServiceApplication in 1.901 seconds (JVM running for 92.114)
+2025-07-15 09:43:46.952  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-07-15 09:44:04.466  INFO [cnt-mobile-service,,] 12336 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 4 class path changes (0 additions, 0 deletions, 4 modifications)
+2025-07-15 09:44:04.467  INFO [cnt-mobile-service,,] 12336 --- [Thread-23] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-07-15 09:44:04.476  INFO [cnt-mobile-service,,] 12336 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-07-15 09:44:04.477  INFO [cnt-mobile-service,,] 12336 --- [Thread-23] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-07-15 09:44:04.483  INFO [cnt-mobile-service,,] 12336 --- [Thread-23] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-15 09:44:04.484  INFO [cnt-mobile-service,,] 12336 --- [Thread-23] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown initiated...
+2025-07-15 09:44:04.492  INFO [cnt-mobile-service,,] 12336 --- [Thread-23] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown completed.
+2025-07-15 09:44:04.739  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Starting CntMobileServiceApplication using Java 17.0.10 on HQ-ITDEV2024-02-PC with PID 12336 (C:\Users\apb\Desktop\API\2. Cross Bank\1.1. Mobile Service\target\classes started by apb in C:\Users\apb\Desktop\API\2. Cross Bank\1.1. Mobile Service)
+2025-07-15 09:44:04.739 DEBUG [cnt-mobile-service,,] 12336 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Running with Spring Boot v2.7.17, Spring v5.3.30
+2025-07-15 09:44:04.739  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : The following 1 profile is active: "dev"
+2025-07-15 09:44:05.004  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-15 09:44:05.010  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 5 ms. Found 0 JPA repository interfaces.
+2025-07-15 09:44:05.076  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=447d5027-2530-3fd6-ab9f-1553204b82ee
+2025-07-15 09:44:05.199  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 3031 (http)
+2025-07-15 09:44:05.199  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-07-15 09:44:05.199  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2025-07-15 09:44:05.218  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] c.c.C.[.[.[/api/v2/cs/mobile/cross/bank] : Initializing Spring embedded WebApplicationContext
+2025-07-15 09:44:05.218  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 478 ms
+2025-07-15 09:44:05.481  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-15 09:44:05.485  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Starting...
+2025-07-15 09:44:05.490  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Start completed.
+2025-07-15 09:44:05.491  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MariaDBDialect
+2025-07-15 09:44:05.599  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-07-15 09:44:05.600  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-15 09:44:05.857  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint(s) beneath base path '/actuator'
+2025-07-15 09:44:06.051  WARN [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-07-15 09:44:06.264  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@3c33aab7, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@63bfdcb4, org.springframework.security.web.context.SecurityContextPersistenceFilter@6f94723d, org.springframework.security.web.header.HeaderWriterFilter@749fb199, org.springframework.web.filter.CorsFilter@26284c68, org.springframework.security.web.authentication.logout.LogoutFilter@43a41715, org.springframework.security.oauth2.provider.authentication.OAuth2AuthenticationProcessingFilter@506b4493, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1339e859, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@7a529235, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@8391c5f, org.springframework.security.web.session.SessionManagementFilter@8fdcf52, org.springframework.security.web.access.ExceptionTranslationFilter@4d3c7d29, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@1c46c2db]
+2025-07-15 09:44:06.268  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@52173deb, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@5818a10a, org.springframework.security.web.context.SecurityContextPersistenceFilter@54586a55, org.springframework.security.web.header.HeaderWriterFilter@4ae60c3d, org.springframework.security.web.authentication.logout.LogoutFilter@7b43b0a5, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@2d5ea120, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@57a3d752, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@2f1c2116, org.springframework.security.web.session.SessionManagementFilter@34f1f6e1, org.springframework.security.web.access.ExceptionTranslationFilter@100d2e50, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@135010e4]
+2025-07-15 09:44:06.434  WARN [cnt-mobile-service,,] 12336 --- [restartedMain] s.o.SpringCloudSecurityAutoConfiguration : All Spring Cloud Security modules and starters are deprecated. They will be moved to individual projects in the next major release.
+2025-07-15 09:44:06.508  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 3031 (http) with context path '/api/v2/cs/mobile/cross/bank'
+2025-07-15 09:44:06.637  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Started CntMobileServiceApplication in 2.045 seconds (JVM running for 111.8)
+2025-07-15 09:44:06.639  INFO [cnt-mobile-service,,] 12336 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged

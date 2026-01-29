@@ -1,0 +1,1041 @@
+2026-01-27 00:07:20.684  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m7s673ms).
+2026-01-27 00:41:10.705  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m7s404ms).
+2026-01-27 00:58:52.838  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m7s696ms).
+2026-01-27 01:15:00.648  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m7s810ms).
+2026-01-27 01:45:34.602  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=15m33s759ms).
+2026-01-27 02:01:42.906  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m8s304ms).
+2026-01-27 02:18:20.616  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m7s700ms).
+2026-01-27 03:04:28.214  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m7s185ms).
+2026-01-27 03:22:40.355  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=15m29s211ms).
+2026-01-27 03:54:52.644  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m8s58ms).
+2026-01-27 04:15:18.357  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m8s846ms).
+2026-01-27 04:47:46.439  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=15m49s611ms).
+2026-01-27 05:07:13.410  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=15m39s547ms).
+2026-01-27 05:39:31.757  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=15m39s178ms).
+2026-01-27 05:58:18.232  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m7s829ms).
+2026-01-27 06:14:03.135  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=15m44s903ms).
+2026-01-27 06:44:38.191  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=15m34s877ms).
+2026-01-27 07:00:19.246  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=15m41s55ms).
+2026-01-27 07:46:27.620  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m7s839ms).
+2026-01-27 08:02:35.536  WARN [MOBILE_BANKING_APP,,] 77782 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m7s916ms).
+2026-01-27 08:31:53.386  INFO [MOBILE_BANKING_APP,464e1ff7c8193abb,464e1ff7c8193abb] 77782 --- [http-nio-0.0.0.0-8081-exec-9] c.l.a.m.controller.QRController          : GET /api/v1/qr/customer/profile/3609 with langCode=lo
+2026-01-27 08:31:53.393 DEBUG [MOBILE_BANKING_APP,464e1ff7c8193abb,464e1ff7c8193abb] 77782 --- [http-nio-0.0.0.0-8081-exec-9] c.l.a.m.services.Impl.QRServiceImpl      : Finding customer profile for customerId: 3609 with langCode: lo
+2026-01-27 08:31:53.399  INFO [MOBILE_BANKING_APP,464e1ff7c8193abb,464e1ff7c8193abb] 77782 --- [http-nio-0.0.0.0-8081-exec-9] c.l.a.m.services.Impl.QRServiceImpl      : Customer profile not found for customerId: 3609
+2026-01-27 08:31:53.402  INFO [MOBILE_BANKING_APP,464e1ff7c8193abb,464e1ff7c8193abb] 77782 --- [http-nio-0.0.0.0-8081-exec-9] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = {
+  "header" : {
+    "timestamp" : "01-27-2026 08:31:53",
+    "code" : "4004",
+    "message" : "Customer profile not found for customerId: 3609",
+    "status" : "04",
+    "traceId" : "464e1ff7c8193abb"
+  },
+  "body" : null
+}
+2026-01-27 08:34:09.692  INFO [MOBILE_BANKING_APP,e9776e9142817112,e9776e9142817112] 77782 --- [http-nio-0.0.0.0-8081-exec-1] c.l.a.m.controller.QRController          : GET /api/v1/qr/customer/profile/33 with langCode=lo
+2026-01-27 08:34:09.695 DEBUG [MOBILE_BANKING_APP,e9776e9142817112,e9776e9142817112] 77782 --- [http-nio-0.0.0.0-8081-exec-1] c.l.a.m.services.Impl.QRServiceImpl      : Finding customer profile for customerId: 33 with langCode: lo
+2026-01-27 08:34:09.700  INFO [MOBILE_BANKING_APP,e9776e9142817112,e9776e9142817112] 77782 --- [http-nio-0.0.0.0-8081-exec-1] c.l.a.m.services.Impl.QRServiceImpl      : Successfully found customer profile for customerId: 33
+2026-01-27 08:34:09.702  INFO [MOBILE_BANKING_APP,e9776e9142817112,e9776e9142817112] 77782 --- [http-nio-0.0.0.0-8081-exec-1] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = {
+  "header" : {
+    "timestamp" : "01-27-2026 08:34:09",
+    "code" : "0000",
+    "message" : "Successfully",
+    "status" : "01",
+    "traceId" : "e9776e9142817112"
+  },
+  "body" : {
+    "rfDocTypeId" : 1,
+    "shortVideo" : "files-storage/video/0000000033/20251218_44735c6ab0e74841a414e34ab7bab83d_REC7734616355432779656.mp4",
+    "rfDocPhoto1" : "files-storage/files/0000000033/20251218_a7d97a89d4a94a52bdeb0460708b1606_1766049873.jpg",
+    "profilePhoto" : "files-storage/files/0000000033/20251218_5c3382c492654a37983bbad7794d7869_image_cropper_1766049923704.png",
+    "customerId" : 33,
+    "rfDocPhoto2" : "files-storage/files/0000000033/20251218_ed2c6a2c731f4533b9aaf1a7c3afd1a6_image_cropper_1766049923704.png",
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "customerProfileId" : 3641,
+    "rfDocNo" : "100147594"
+  }
+}
+2026-01-27 08:45:25.435  INFO [MOBILE_BANKING_APP,33a6b1374393d199,33a6b1374393d199] 77782 --- [http-nio-0.0.0.0-8081-exec-10] c.l.a.m.controller.QRController          : GET /api/v1/qr/customer/all
+2026-01-27 08:45:25.509  INFO [MOBILE_BANKING_APP,33a6b1374393d199,33a6b1374393d199] 77782 --- [http-nio-0.0.0.0-8081-exec-10] c.l.a.m.services.Impl.QRServiceImpl      : {find_all_customer Successful}
+2026-01-27 08:45:25.511  INFO [MOBILE_BANKING_APP,33a6b1374393d199,33a6b1374393d199] 77782 --- [http-nio-0.0.0.0-8081-exec-10] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = {
+  "header" : {
+    "timestamp" : "01-27-2026 08:45:25",
+    "code" : "0000",
+    "message" : "Successfully",
+    "status" : "01",
+    "traceId" : "33a6b1374393d199"
+  },
+  "body" : {
+    "content" : [ {
+      "id" : 1,
+      "userName" : "TEST"
+    } ],
+    "pageable" : {
+      "sort" : {
+        "sorted" : false,
+        "unsorted" : true,
+        "empty" : true
+      },
+      "pageNumber" : 0,
+      "pageSize" : 10,
+      "offset" : 0,
+      "paged" : true,
+      "unpaged" : false
+    },
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "last" : true,
+    "first" : true,
+    "numberOfElements" : 1,
+    "size" : 10,
+    "number" : 0,
+    "sort" : {
+      "sorted" : false,
+      "unsorted" : true,
+      "empty" : true
+    },
+    "empty" : false
+  }
+}
+2026-01-27 08:45:55.104  INFO [MOBILE_BANKING_APP,a718fec025cdbddc,a718fec025cdbddc] 77782 --- [http-nio-0.0.0.0-8081-exec-4] c.l.a.m.controller.QRController          : GET /api/v1/qr/customer/all
+2026-01-27 08:45:55.109  INFO [MOBILE_BANKING_APP,a718fec025cdbddc,a718fec025cdbddc] 77782 --- [http-nio-0.0.0.0-8081-exec-4] c.l.a.m.services.Impl.QRServiceImpl      : {find_all_customer Successful}
+2026-01-27 08:45:55.111  INFO [MOBILE_BANKING_APP,a718fec025cdbddc,a718fec025cdbddc] 77782 --- [http-nio-0.0.0.0-8081-exec-4] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = {
+  "header" : {
+    "timestamp" : "01-27-2026 08:45:55",
+    "code" : "0000",
+    "message" : "Successfully",
+    "status" : "01",
+    "traceId" : "a718fec025cdbddc"
+  },
+  "body" : {
+    "content" : [ {
+      "id" : 1,
+      "userName" : "TEST"
+    } ],
+    "pageable" : {
+      "sort" : {
+        "sorted" : false,
+        "unsorted" : true,
+        "empty" : true
+      },
+      "pageNumber" : 0,
+      "pageSize" : 10,
+      "offset" : 0,
+      "paged" : true,
+      "unpaged" : false
+    },
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "last" : true,
+    "first" : true,
+    "numberOfElements" : 1,
+    "size" : 10,
+    "number" : 0,
+    "sort" : {
+      "sorted" : false,
+      "unsorted" : true,
+      "empty" : true
+    },
+    "empty" : false
+  }
+}
+2026-01-27 08:46:27.904  INFO [MOBILE_BANKING_APP,,] 77782 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-27 08:46:27.908  INFO [MOBILE_BANKING_APP,,] 77782 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-01-27 08:46:27.914  INFO [MOBILE_BANKING_APP,,] 77782 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-27 08:46:27.916  INFO [MOBILE_BANKING_APP,,] 77782 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown initiated...
+2026-01-27 08:46:27.921  INFO [MOBILE_BANKING_APP,,] 77782 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown completed.
+2026-01-27 08:55:47.024  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Starting CntMobileServiceApplication using Java 17.0.17 on Macs-Mac-Studio.local with PID 93204 (/Users/macosapbdev/Desktop/Test/1.1. Mobile Service/target/classes started by macosapbdev in /Users/macosapbdev/Desktop/Test/1.1. Mobile Service)
+2026-01-27 08:55:47.024 DEBUG [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Running with Spring Boot v2.7.17, Spring v5.3.30
+2026-01-27 08:55:47.024  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : The following 1 profile is active: "dev"
+2026-01-27 08:55:47.043  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in /Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-core/2.3.0.1/jaxb-core-2.3.0.1.jar referenced one or more files that do not exist: file:/Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-core/2.3.0.1/jaxb-api.jar
+2026-01-27 08:55:47.043  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in /Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/jaxb-impl-2.3.1.jar referenced one or more files that do not exist: file:/Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/jaxb-runtime-2.3.1.jar,file:/Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/txw2-2.3.1.jar,file:/Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/istack-commons-runtime-3.0.7.jar,file:/Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/stax-ex-1.8.jar,file:/Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/FastInfoset-1.2.15.jar,file:/Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/javax.activation-api-1.2.0.jar
+2026-01-27 08:55:47.043  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-27 08:55:47.044  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-01-27 08:55:47.618  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-27 08:55:47.647  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 25 ms. Found 5 JPA repository interfaces.
+2026-01-27 08:55:47.810  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=f43a8f53-0ee8-3323-88e0-f2751eaef3be
+2026-01-27 08:55:48.324  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2026-01-27 08:55:48.329  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-27 08:55:48.329  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2026-01-27 08:55:48.368  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] o.a.c.c.C.[.[localhost].[/api/v1/qr]     : Initializing Spring embedded WebApplicationContext
+2026-01-27 08:55:48.369  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1325 ms
+2026-01-27 08:55:48.838  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-27 08:55:48.873  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-01-27 08:55:48.948  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-01-27 08:55:49.003  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Starting...
+2026-01-27 08:55:49.039  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Start completed.
+2026-01-27 08:55:49.050  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MariaDBDialect
+2026-01-27 08:55:49.492  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-01-27 08:55:49.497  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-27 08:55:50.314  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-01-27 08:55:50.585  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-01-27 08:55:50.929  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@29d2bd69, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@5042409b, org.springframework.security.web.context.SecurityContextPersistenceFilter@40404a89, org.springframework.security.web.header.HeaderWriterFilter@2f3d8a33, org.springframework.web.filter.CorsFilter@18130fb6, org.springframework.security.web.authentication.logout.LogoutFilter@492ec45b, org.springframework.security.oauth2.provider.authentication.OAuth2AuthenticationProcessingFilter@49d3fdfc, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@6c4c925b, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@5b28a8cd, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@472acdb3, org.springframework.security.web.session.SessionManagementFilter@ff07dd9, org.springframework.security.web.access.ExceptionTranslationFilter@390e0d19, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@b126309]
+2026-01-27 08:55:50.933  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@5d092d02, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@6031c8c1, org.springframework.security.web.context.SecurityContextPersistenceFilter@5fc0c54b, org.springframework.security.web.header.HeaderWriterFilter@4bc0fe9f, org.springframework.security.web.authentication.logout.LogoutFilter@3f6c2130, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@3dd29433, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@712ab110, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1468ece3, org.springframework.security.web.session.SessionManagementFilter@441a7f0f, org.springframework.security.web.access.ExceptionTranslationFilter@6d21fa2a, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@6000174c]
+2026-01-27 08:55:51.001  WARN [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] s.o.SpringCloudSecurityAutoConfiguration : All Spring Cloud Security modules and starters are deprecated. They will be moved to individual projects in the next major release.
+2026-01-27 08:55:51.081  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path '/api/v1/qr'
+2026-01-27 08:55:51.210  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Started CntMobileServiceApplication in 4.378 seconds (JVM running for 9.73)
+2026-01-27 08:55:51.381  INFO [MOBILE_BANKING_APP,,] 93204 --- [RMI TCP Connection(2)-10.2.6.177] o.a.c.c.C.[.[localhost].[/api/v1/qr]     : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-27 08:55:51.381  INFO [MOBILE_BANKING_APP,,] 93204 --- [RMI TCP Connection(2)-10.2.6.177] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-01-27 08:55:51.382  INFO [MOBILE_BANKING_APP,,] 93204 --- [RMI TCP Connection(2)-10.2.6.177] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-01-27 08:55:58.065  INFO [MOBILE_BANKING_APP,021b6aedfd6b9d7e,021b6aedfd6b9d7e] 93204 --- [http-nio-0.0.0.0-8081-exec-8] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = springfox.documentation.swagger.web.UiConfiguration@7968b528
+2026-01-27 08:55:58.085  INFO [MOBILE_BANKING_APP,13e35c70d842d262,13e35c70d842d262] 93204 --- [http-nio-0.0.0.0-8081-exec-10] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = springfox.documentation.swagger.web.SecurityConfiguration@2382be34
+2026-01-27 08:55:58.093  INFO [MOBILE_BANKING_APP,29e6922a15ea4521,29e6922a15ea4521] 93204 --- [http-nio-0.0.0.0-8081-exec-1] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = [springfox.documentation.swagger.web.SwaggerResource@7c0d619]
+2026-01-27 08:55:58.159  INFO [MOBILE_BANKING_APP,8bda9e1022554710,8bda9e1022554710] 93204 --- [http-nio-0.0.0.0-8081-exec-2] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = springfox.documentation.spring.web.json.Json@8f2db32
+2026-01-27 08:55:58.245  INFO [MOBILE_BANKING_APP,b5c1e8af9351280c,b5c1e8af9351280c] 93204 --- [http-nio-0.0.0.0-8081-exec-3] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = springfox.documentation.spring.web.json.Json@6ba52270
+2026-01-27 08:56:05.613  INFO [MOBILE_BANKING_APP,e4b596e0f1d44de2,e4b596e0f1d44de2] 93204 --- [http-nio-0.0.0.0-8081-exec-1] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = springfox.documentation.swagger.web.UiConfiguration@7968b528
+2026-01-27 08:56:05.620  INFO [MOBILE_BANKING_APP,74fa217cec9f086d,74fa217cec9f086d] 93204 --- [http-nio-0.0.0.0-8081-exec-2] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = springfox.documentation.swagger.web.SecurityConfiguration@2382be34
+2026-01-27 08:56:05.624  INFO [MOBILE_BANKING_APP,22e7d8c365cba42c,22e7d8c365cba42c] 93204 --- [http-nio-0.0.0.0-8081-exec-3] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = [springfox.documentation.swagger.web.SwaggerResource@784e8c68]
+2026-01-27 08:56:05.653  INFO [MOBILE_BANKING_APP,48adc1cc54609a05,48adc1cc54609a05] 93204 --- [http-nio-0.0.0.0-8081-exec-6] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = springfox.documentation.spring.web.json.Json@5cddacda
+2026-01-27 08:56:05.743  INFO [MOBILE_BANKING_APP,e49fa304c502824e,e49fa304c502824e] 93204 --- [http-nio-0.0.0.0-8081-exec-5] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = springfox.documentation.spring.web.json.Json@2d3bfed1
+2026-01-27 08:56:10.769  INFO [MOBILE_BANKING_APP,24c2524b1765adf0,24c2524b1765adf0] 93204 --- [http-nio-0.0.0.0-8081-exec-8] c.l.a.m.controller.QRController          : GET /api/v1/qr/customer/all
+2026-01-27 08:56:10.876  INFO [MOBILE_BANKING_APP,24c2524b1765adf0,24c2524b1765adf0] 93204 --- [http-nio-0.0.0.0-8081-exec-8] c.l.a.m.services.Impl.QRServiceImpl      : {find_all_customer Successful}
+2026-01-27 08:56:10.879  INFO [MOBILE_BANKING_APP,24c2524b1765adf0,24c2524b1765adf0] 93204 --- [http-nio-0.0.0.0-8081-exec-8] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = {
+  "header" : {
+    "timestamp" : "01-27-2026 08:56:10",
+    "code" : "0000",
+    "message" : "Successfully",
+    "status" : "01",
+    "traceId" : "24c2524b1765adf0"
+  },
+  "body" : {
+    "content" : [ {
+      "id" : 1,
+      "userName" : "TEST"
+    } ],
+    "pageable" : {
+      "sort" : {
+        "sorted" : false,
+        "unsorted" : true,
+        "empty" : true
+      },
+      "pageNumber" : 0,
+      "pageSize" : 10,
+      "offset" : 0,
+      "paged" : true,
+      "unpaged" : false
+    },
+    "totalPages" : 1,
+    "last" : true,
+    "totalElements" : 1,
+    "first" : true,
+    "numberOfElements" : 1,
+    "size" : 10,
+    "number" : 0,
+    "sort" : {
+      "sorted" : false,
+      "unsorted" : true,
+      "empty" : true
+    },
+    "empty" : false
+  }
+}
+2026-01-27 08:56:20.420  INFO [MOBILE_BANKING_APP,6b65e9072383a722,6b65e9072383a722] 93204 --- [http-nio-0.0.0.0-8081-exec-7] c.l.a.m.controller.QRController          : GET /api/v1/qr/customer/profile/all with langCode=lo
+2026-01-27 08:56:20.424 DEBUG [MOBILE_BANKING_APP,6b65e9072383a722,6b65e9072383a722] 93204 --- [http-nio-0.0.0.0-8081-exec-7] c.l.a.m.services.Impl.QRServiceImpl      : Finding all customer profiles with langCode: lo
+2026-01-27 08:56:20.461  INFO [MOBILE_BANKING_APP,6b65e9072383a722,6b65e9072383a722] 93204 --- [http-nio-0.0.0.0-8081-exec-7] c.l.a.m.services.Impl.QRServiceImpl      : Successfully fetched 40 customer profiles
+2026-01-27 08:56:20.465  INFO [MOBILE_BANKING_APP,6b65e9072383a722,6b65e9072383a722] 93204 --- [http-nio-0.0.0.0-8081-exec-7] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = {
+  "header" : {
+    "timestamp" : "01-27-2026 08:56:20",
+    "code" : "0000",
+    "message" : "Successfully",
+    "status" : "01",
+    "traceId" : "6b65e9072383a722"
+  },
+  "body" : [ {
+    "rfDocTypeId" : 1,
+    "profilePhoto" : "files-storage/files/0000000001/20250722_59a0f570f676436994dde990f30f50e7_image_cropper_1753173017407.png",
+    "rfDocPhoto1" : "files-storage/files/0000000001/20250722_fc9981c74c5f4a188b628e4c6ae16d9d_image_cropper_1753172989960.png",
+    "shortVideo" : "files-storage/video/0000000001/20250722_708893f18291459ebe00c150a25c44e0_REC3460148658204291911.mp4",
+    "rfDocPhoto2" : "files-storage/files/0000000001/20250722_b5e4e2dd4c3e43d5b6d6302817488d99_image_cropper_1753173017407.png",
+    "customerId" : 1,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "customerProfileId" : 3609,
+    "rfDocNo" : "4566655677667888"
+  }, {
+    "rfDocTypeId" : 1,
+    "rfDocNo" : "000111",
+    "rfDocPhoto2" : "files-storage/files/0000000002/20250722_e22d51c1b86e443c941b9db8f8ebed58_image_cropper_C7AD0151-0CA8-40DB-A2CA-69F0CC7897CF-1475-00000247440A9769.png",
+    "profilePhoto" : "files-storage/files/0000000002/20250722_50b58a1429ac40448b5600f1ca652779_image_cropper_C7AD0151-0CA8-40DB-A2CA-69F0CC7897CF-1475-00000247440A9769.png",
+    "shortVideo" : "files-storage/video/0000000002/20250722_ba282fd4473f44cd96c0dd0b89432adb_REC_8B3F40D4-7F6F-494E-86BA-87869808390A.mp4",
+    "customerId" : 2,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "rfDocPhoto1" : "files-storage/files/0000000002/20250722_dad764a5fbb1499e8c5f08004d3a2fa8_image_cropper_E32F73A1-EEDA-4609-BF8F-8D5DECAE5450-1475-000002471135D89A.png",
+    "customerProfileId" : 3610
+  }, {
+    "rfDocTypeId" : 1,
+    "profilePhoto" : "files-storage/files/0000000003/20250722_14cad52bb139407c98170d0500500a19_image_cropper_E9CCDB74-4797-4846-B2B6-99518D4B7FE9-1475-0000024B53864E73.png",
+    "rfDocPhoto2" : "files-storage/files/0000000003/20250722_961c529078b54650a3a45ca93e30dc63_image_cropper_E9CCDB74-4797-4846-B2B6-99518D4B7FE9-1475-0000024B53864E73.png",
+    "rfDocPhoto1" : "files-storage/files/0000000003/20250722_a4df56bd3abb48bd866b6a034c9698ec_image_cropper_2099EA98-560D-400B-BF87-4CC9157AB1E1-1475-0000024B44CFDCEA.png",
+    "rfDocNo" : "000-111",
+    "customerId" : 3,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "shortVideo" : "files-storage/video/0000000003/20250722_60813b66043042eda49edf68878551d8_REC_BAE9B0BD-C6CD-441A-A97A-C83AA5606E54.mp4",
+    "customerProfileId" : 3611
+  }, {
+    "rfDocTypeId" : 1,
+    "profilePhoto" : "files-storage/files/0000000004/20250722_306f72c1e28441c0ac9381adb64b2a22_image_cropper_1753179369584.png",
+    "customerProfileId" : 3612,
+    "shortVideo" : "files-storage/video/0000000004/20250722_cd5507cd362445f19f9ebea936b37258_REC1451048996029243386.mp4",
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "customerId" : 4,
+    "rfDocNo" : "578874678998",
+    "rfDocPhoto1" : "files-storage/files/0000000004/20250722_7ac0359a66f2443a882e1395d40605d7_image_cropper_1753179360414.png",
+    "rfDocPhoto2" : "files-storage/files/0000000004/20250722_3ae4fb50e4b8432e843cb53bf0adb9ab_image_cropper_1753179369584.png"
+  }, {
+    "rfDocTypeId" : 1,
+    "profilePhoto" : "files-storage/files/0000000005/20250804_d4ade536453d41089a920747d8585fd8_image_cropper_1754273386386.png",
+    "shortVideo" : "files-storage/video/0000000005/20250804_ccfadcf09c1f4958bfba818de1b2c283_REC4613554378793430668.mp4",
+    "rfDocNo" : "111111",
+    "rfDocPhoto1" : "files-storage/files/0000000005/20250804_733f3d0b5f1e4680a5e04734f13a67e6_image_cropper_1754273374611.png",
+    "rfDocPhoto2" : "files-storage/files/0000000005/20250804_2e9128bf2ba84f47ad76efbd7af44c05_image_cropper_1754273386386.png",
+    "customerProfileId" : 3613,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "customerId" : 5
+  }, {
+    "rfDocTypeId" : 1,
+    "profilePhoto" : "files-storage/files/0000000006/20250807_a596114d42864d4dbc1bc20caaf53bb1_image_cropper_F9519BC8-7C4E-46CD-9515-857DC70F780B-661-000000256F4B4AFB.png",
+    "rfDocPhoto1" : "files-storage/files/0000000006/20250807_c21698f856ae45a5a7c9761adccdb6ab_image_cropper_D8E40340-C0D7-4C6D-918E-2A1D68972711-661-00000025644861EB.png",
+    "shortVideo" : "files-storage/video/0000000006/20250807_a848417095ec45deabadb21139603628_REC_C6A8BA79-0E83-4A17-B2F0-B397070F933C.mp4",
+    "customerProfileId" : 3614,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "rfDocPhoto2" : "files-storage/files/0000000006/20250807_136b288432f54715a75e72f66b2fcb52_image_cropper_F9519BC8-7C4E-46CD-9515-857DC70F780B-661-000000256F4B4AFB.jpeg",
+    "rfDocNo" : "01010101",
+    "customerId" : 6
+  }, {
+    "rfDocTypeId" : 1,
+    "rfDocPhoto2" : null,
+    "rfDocNo" : "22",
+    "profilePhoto" : null,
+    "rfDocPhoto1" : null,
+    "customerProfileId" : 3615,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "shortVideo" : null,
+    "customerId" : 7
+  }, {
+    "customerId" : 8,
+    "rfDocTypeId" : 1,
+    "profilePhoto" : "files-storage/files/0000000008/20250829_030856ac557f49fda3bc1698a1d2c487_image_cropper_1756440369376.png",
+    "customerProfileId" : 3616,
+    "rfDocPhoto1" : "files-storage/files/0000000008/20250829_862fdd041aae40f19cdb396b083e380d_image_cropper_1756440357497.png",
+    "rfDocNo" : "1234567890",
+    "rfDocPhoto2" : "files-storage/files/0000000008/20250829_fe12ebbea200436eb04e8b8c7d7fb0af_image_cropper_1756440369376.png",
+    "shortVideo" : "files-storage/video/0000000008/20250829_6b8a6d368e6842328dedfcfa35f20abb_REC527616500269700921.mp4",
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ"
+  }, {
+    "rfDocTypeId" : 1,
+    "rfDocPhoto2" : "files-storage/files/0000000009/20250829_5769350e4422498287a1c54f1aeb7ac2_image_cropper_1756440369376.png",
+    "customerId" : 9,
+    "rfDocNo" : "177",
+    "shortVideo" : "files-storage/video/0000000009/20250829_f8584cbfd62d4c0b8e1dc07e682073c0_REC527616500269700921.mp4",
+    "customerProfileId" : 3617,
+    "rfDocPhoto1" : "files-storage/files/0000000009/20250829_8e976a5dcab944018b9f30a9e004b1ad_image_cropper_1756440357497.png",
+    "profilePhoto" : "files-storage/files/0000000009/20250829_db51edbfed1b457887b7a58a0480a911_image_cropper_1756440369376.png",
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ"
+  }, {
+    "rfDocTypeId" : 1,
+    "rfDocPhoto2" : null,
+    "rfDocNo" : "2047240001",
+    "customerId" : 10,
+    "profilePhoto" : null,
+    "customerProfileId" : 3618,
+    "rfDocPhoto1" : null,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "shortVideo" : null
+  }, {
+    "rfDocTypeId" : 1,
+    "rfDocNo" : "2047240002",
+    "rfDocPhoto2" : null,
+    "customerId" : 11,
+    "profilePhoto" : null,
+    "customerProfileId" : 3619,
+    "rfDocPhoto1" : null,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "shortVideo" : null
+  }, {
+    "customerProfileId" : 3620,
+    "rfDocTypeId" : 1,
+    "rfDocPhoto2" : null,
+    "rfDocNo" : "2047240001",
+    "profilePhoto" : null,
+    "customerId" : 12,
+    "rfDocPhoto1" : null,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "shortVideo" : null
+  }, {
+    "rfDocTypeId" : 1,
+    "rfDocNo" : "2047240002",
+    "rfDocPhoto2" : null,
+    "customerProfileId" : 3621,
+    "profilePhoto" : null,
+    "customerId" : 13,
+    "rfDocPhoto1" : null,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "shortVideo" : null
+  }, {
+    "rfDocTypeId" : 1,
+    "rfDocPhoto2" : null,
+    "rfDocNo" : "2047240001",
+    "customerProfileId" : 3622,
+    "profilePhoto" : null,
+    "customerId" : 14,
+    "rfDocPhoto1" : null,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "shortVideo" : null
+  }, {
+    "rfDocTypeId" : 1,
+    "rfDocNo" : "2047240002",
+    "rfDocPhoto2" : null,
+    "customerProfileId" : 3623,
+    "profilePhoto" : null,
+    "customerId" : 15,
+    "rfDocPhoto1" : null,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "shortVideo" : null
+  }, {
+    "rfDocTypeId" : 1,
+    "rfDocPhoto2" : null,
+    "rfDocNo" : "2047240001",
+    "profilePhoto" : null,
+    "rfDocPhoto1" : null,
+    "customerId" : 16,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "customerProfileId" : 3624,
+    "shortVideo" : null
+  }, {
+    "rfDocTypeId" : 1,
+    "rfDocNo" : "2047240002",
+    "rfDocPhoto2" : null,
+    "profilePhoto" : null,
+    "rfDocPhoto1" : null,
+    "customerId" : 17,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "shortVideo" : null,
+    "customerProfileId" : 3625
+  }, {
+    "rfDocTypeId" : 1,
+    "rfDocPhoto2" : null,
+    "rfDocNo" : "2047240001",
+    "profilePhoto" : null,
+    "rfDocPhoto1" : null,
+    "customerId" : 18,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "shortVideo" : null,
+    "customerProfileId" : 3626
+  }, {
+    "rfDocTypeId" : 1,
+    "rfDocNo" : "2047240002",
+    "rfDocPhoto2" : null,
+    "profilePhoto" : null,
+    "rfDocPhoto1" : null,
+    "customerId" : 19,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "shortVideo" : null,
+    "customerProfileId" : 3627
+  }, {
+    "rfDocTypeId" : 1,
+    "rfDocPhoto2" : null,
+    "rfDocNo" : "2047240001",
+    "profilePhoto" : null,
+    "rfDocPhoto1" : null,
+    "customerProfileId" : 3628,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "customerId" : 20,
+    "shortVideo" : null
+  }, {
+    "rfDocTypeId" : 1,
+    "rfDocNo" : "2047240002",
+    "rfDocPhoto2" : null,
+    "profilePhoto" : null,
+    "rfDocPhoto1" : null,
+    "customerProfileId" : 3629,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "shortVideo" : null,
+    "customerId" : 21
+  }, {
+    "rfDocTypeId" : 1,
+    "rfDocPhoto2" : null,
+    "rfDocNo" : "2047240001",
+    "profilePhoto" : null,
+    "rfDocPhoto1" : null,
+    "customerProfileId" : 3630,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "shortVideo" : null,
+    "customerId" : 22
+  }, {
+    "rfDocTypeId" : 1,
+    "rfDocNo" : "2047240002",
+    "rfDocPhoto2" : null,
+    "profilePhoto" : null,
+    "rfDocPhoto1" : null,
+    "customerProfileId" : 3631,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "shortVideo" : null,
+    "customerId" : 23
+  }, {
+    "customerId" : 24,
+    "rfDocTypeId" : 1,
+    "rfDocPhoto2" : null,
+    "rfDocNo" : "2047240001",
+    "profilePhoto" : null,
+    "customerProfileId" : 3632,
+    "rfDocPhoto1" : null,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "shortVideo" : null
+  }, {
+    "rfDocTypeId" : 1,
+    "rfDocNo" : "2047240002",
+    "rfDocPhoto2" : null,
+    "customerId" : 25,
+    "profilePhoto" : null,
+    "customerProfileId" : 3633,
+    "rfDocPhoto1" : null,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "shortVideo" : null
+  }, {
+    "rfDocTypeId" : 1,
+    "rfDocPhoto2" : null,
+    "rfDocNo" : "2047240001",
+    "customerId" : 26,
+    "profilePhoto" : null,
+    "customerProfileId" : 3634,
+    "rfDocPhoto1" : null,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "shortVideo" : null
+  }, {
+    "rfDocTypeId" : 1,
+    "rfDocNo" : "2047240002",
+    "rfDocPhoto2" : null,
+    "customerId" : 27,
+    "profilePhoto" : null,
+    "customerProfileId" : 3635,
+    "rfDocPhoto1" : null,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "shortVideo" : null
+  }, {
+    "customerProfileId" : 3636,
+    "rfDocTypeId" : 1,
+    "rfDocPhoto2" : null,
+    "rfDocNo" : "2047240001",
+    "profilePhoto" : null,
+    "customerId" : 28,
+    "rfDocPhoto1" : null,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "shortVideo" : null
+  }, {
+    "rfDocTypeId" : 1,
+    "rfDocNo" : "2047240002",
+    "rfDocPhoto2" : null,
+    "customerProfileId" : 3637,
+    "profilePhoto" : null,
+    "customerId" : 29,
+    "rfDocPhoto1" : null,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "shortVideo" : null
+  }, {
+    "rfDocTypeId" : 1,
+    "rfDocPhoto2" : null,
+    "rfDocNo" : "2047240001",
+    "customerProfileId" : 3638,
+    "profilePhoto" : null,
+    "customerId" : 30,
+    "rfDocPhoto1" : null,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "shortVideo" : null
+  }, {
+    "rfDocTypeId" : 1,
+    "rfDocNo" : "2047240002",
+    "rfDocPhoto2" : null,
+    "customerProfileId" : 3639,
+    "profilePhoto" : null,
+    "customerId" : 31,
+    "rfDocPhoto1" : null,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "shortVideo" : null
+  }, {
+    "rfDocTypeId" : 1,
+    "profilePhoto" : "files-storage/files/0000000032/20251218_7fe6e162b463469192767188fdd6dfa6_image_cropper_1766039214261.png",
+    "rfDocPhoto1" : "files-storage/files/0000000032/20251218_c835bfc3f0274c369e17729bd7a0438d_1766039122.jpg",
+    "customerId" : 32,
+    "shortVideo" : "files-storage/video/0000000032/20251218_8238d5832d79419f87891f123cbb528a_REC8973458512977532583.mp4",
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "customerProfileId" : 3640,
+    "rfDocPhoto2" : "files-storage/files/0000000032/20251218_53cbb731ac3f48c1a1dc2c5d79aec5ae_image_cropper_1766039214261.png",
+    "rfDocNo" : "856010219960713"
+  }, {
+    "rfDocTypeId" : 1,
+    "shortVideo" : "files-storage/video/0000000033/20251218_44735c6ab0e74841a414e34ab7bab83d_REC7734616355432779656.mp4",
+    "rfDocPhoto1" : "files-storage/files/0000000033/20251218_a7d97a89d4a94a52bdeb0460708b1606_1766049873.jpg",
+    "profilePhoto" : "files-storage/files/0000000033/20251218_5c3382c492654a37983bbad7794d7869_image_cropper_1766049923704.png",
+    "customerId" : 33,
+    "rfDocPhoto2" : "files-storage/files/0000000033/20251218_ed2c6a2c731f4533b9aaf1a7c3afd1a6_image_cropper_1766049923704.png",
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "customerProfileId" : 3641,
+    "rfDocNo" : "100147594"
+  }, {
+    "rfDocTypeId" : 1,
+    "rfDocPhoto2" : "files-storage/files/0000000034/20251219_80e77df53b9d49f798699e339840d48c_image_cropper_1766136163820.png",
+    "profilePhoto" : "files-storage/files/0000000034/20251219_cbdaf49b1f3b459db65714f7c86685f3_image_cropper_1766136163820.png",
+    "shortVideo" : "files-storage/video/0000000034/20251219_d02205803c0f4ecc82db7d45cb8da968_REC1389120329453938198.mp4",
+    "rfDocPhoto1" : "files-storage/files/0000000034/20251219_e99c382f51174fc4984a69671ba1175e_1766136103.jpg",
+    "customerId" : 34,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "rfDocNo" : "01-24015160",
+    "customerProfileId" : 3642
+  }, {
+    "rfDocTypeId" : 1,
+    "shortVideo" : "files-storage/video/0000000036/20251222_811e5661c6b6404599f4fb2497a89a8d_REC2926320717857981623.mp4",
+    "profilePhoto" : "files-storage/files/0000000036/20251222_30de2d234ef04806892f1b90682abbe8_image_cropper_1766376842459.png",
+    "customerProfileId" : 3644,
+    "rfDocPhoto2" : "files-storage/files/0000000036/20251222_304e1ff57a5548be80e430a780d46571_image_cropper_1766376842459.png",
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "rfDocPhoto1" : "files-storage/files/0000000036/20251222_051e9d1aa4534d61aec996d06477bf74_1766376743.jpg",
+    "customerId" : 36,
+    "rfDocNo" : "0120023030"
+  }, {
+    "rfDocTypeId" : 1,
+    "shortVideo" : "files-storage/video/0000000037/20251228_4602b3625e7b48beb3f486376a685acc_REC8686773941515045507.mp4",
+    "rfDocNo" : "856010419921080",
+    "rfDocPhoto2" : "files-storage/files/0000000037/20251228_36f9c69093874bcc97ed1e6ba1089c23_image_cropper_1766892670024.png",
+    "customerProfileId" : 3645,
+    "profilePhoto" : "files-storage/files/0000000037/20251228_7247a06d362548f78dfa411e4d2345be_image_cropper_1766892670024.png",
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "rfDocPhoto1" : "files-storage/files/0000000037/20251228_008e345529ef4972b45f266a469cbfbf_1766892563.jpg",
+    "customerId" : 37
+  }, {
+    "rfDocTypeId" : 1,
+    "rfDocPhoto2" : null,
+    "rfDocNo" : "2047240001",
+    "profilePhoto" : null,
+    "rfDocPhoto1" : null,
+    "customerProfileId" : 3646,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "shortVideo" : null,
+    "customerId" : 38
+  }, {
+    "rfDocTypeId" : 1,
+    "rfDocNo" : "2047240002",
+    "rfDocPhoto2" : null,
+    "profilePhoto" : null,
+    "rfDocPhoto1" : null,
+    "customerProfileId" : 3647,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "shortVideo" : null,
+    "customerId" : 39
+  }, {
+    "customerId" : 40,
+    "rfDocTypeId" : 1,
+    "rfDocPhoto2" : null,
+    "rfDocNo" : "2047240001",
+    "profilePhoto" : null,
+    "customerProfileId" : 3648,
+    "rfDocPhoto1" : null,
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "shortVideo" : null
+  }, {
+    "profilePhoto" : "files-storage/files/0000000035/20251219_7e97965bf913404bafc4eb75de1d9b4e_image_cropper_1766136727914.png",
+    "shortVideo" : "files-storage/video/0000000035/20251219_c8e48104878543aea792215b9b072b2b_REC4486144653949538615.mp4",
+    "rfDocNo" : "431",
+    "rfDocPhoto2" : "files-storage/files/0000000035/20251219_921845ae2d034e0294c74bf93b6c7568_image_cropper_1766136727914.png",
+    "rfDocTypeId" : 3,
+    "rfDocPhoto1" : "files-storage/files/0000000035/20251219_6ff220e260e34bee9ed1e02489e1e4cb_1766136659.jpg",
+    "customerId" : 35,
+    "rfDocTypeName" : "ສຳມະໂນຄົວ",
+    "customerProfileId" : 3643
+  } ]
+}
+2026-01-27 08:56:26.465  INFO [MOBILE_BANKING_APP,4db35ba6a1de8cdc,4db35ba6a1de8cdc] 93204 --- [http-nio-0.0.0.0-8081-exec-4] c.l.a.m.controller.QRController          : GET /api/v1/qr/customer/profile/33 with langCode=lo
+2026-01-27 08:56:26.478 DEBUG [MOBILE_BANKING_APP,4db35ba6a1de8cdc,4db35ba6a1de8cdc] 93204 --- [http-nio-0.0.0.0-8081-exec-4] c.l.a.m.services.Impl.QRServiceImpl      : Finding customer profile for customerId: 33 with langCode: lo
+2026-01-27 08:56:26.487  INFO [MOBILE_BANKING_APP,4db35ba6a1de8cdc,4db35ba6a1de8cdc] 93204 --- [http-nio-0.0.0.0-8081-exec-4] c.l.a.m.services.Impl.QRServiceImpl      : Successfully found customer profile for customerId: 33
+2026-01-27 08:56:26.491  INFO [MOBILE_BANKING_APP,4db35ba6a1de8cdc,4db35ba6a1de8cdc] 93204 --- [http-nio-0.0.0.0-8081-exec-4] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = {
+  "header" : {
+    "timestamp" : "01-27-2026 08:56:26",
+    "code" : "0000",
+    "message" : "Successfully",
+    "status" : "01",
+    "traceId" : "4db35ba6a1de8cdc"
+  },
+  "body" : {
+    "rfDocTypeId" : 1,
+    "shortVideo" : "files-storage/video/0000000033/20251218_44735c6ab0e74841a414e34ab7bab83d_REC7734616355432779656.mp4",
+    "rfDocPhoto1" : "files-storage/files/0000000033/20251218_a7d97a89d4a94a52bdeb0460708b1606_1766049873.jpg",
+    "profilePhoto" : "files-storage/files/0000000033/20251218_5c3382c492654a37983bbad7794d7869_image_cropper_1766049923704.png",
+    "customerId" : 33,
+    "rfDocPhoto2" : "files-storage/files/0000000033/20251218_ed2c6a2c731f4533b9aaf1a7c3afd1a6_image_cropper_1766049923704.png",
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "customerProfileId" : 3641,
+    "username" : "0000000033",
+    "rfDocNo" : "100147594"
+  }
+}
+2026-01-27 09:21:00.997  WARN [MOBILE_BANKING_APP,,] 93204 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=14m11s758ms).
+2026-01-27 09:21:23.858  INFO [MOBILE_BANKING_APP,240efb22f5ef1233,240efb22f5ef1233] 93204 --- [http-nio-0.0.0.0-8081-exec-9] c.l.a.m.controller.QRController          : GET /api/v1/qr/static/7TLLYX0J5Y214AXYHZE75IU7
+2026-01-27 09:21:23.863 DEBUG [MOBILE_BANKING_APP,240efb22f5ef1233,240efb22f5ef1233] 93204 --- [http-nio-0.0.0.0-8081-exec-9] c.l.a.m.services.Impl.QRServiceImpl      : Finding QR Static for receiverId: 7TLLYX0J5Y214AXYHZE75IU7
+2026-01-27 09:21:23.883  INFO [MOBILE_BANKING_APP,240efb22f5ef1233,240efb22f5ef1233] 93204 --- [http-nio-0.0.0.0-8081-exec-9] c.l.a.m.services.Impl.QRServiceImpl      : Successfully found QR Static data for receiverId: 7TLLYX0J5Y214AXYHZE75IU7
+2026-01-27 09:21:23.888  INFO [MOBILE_BANKING_APP,240efb22f5ef1233,240efb22f5ef1233] 93204 --- [http-nio-0.0.0.0-8081-exec-9] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = {
+  "header" : {
+    "timestamp" : "01-27-2026 09:21:23",
+    "code" : "0000",
+    "message" : "Successfully",
+    "status" : "01",
+    "traceId" : "240efb22f5ef1233"
+  },
+  "body" : {
+    "qrCode" : "00020101021138670016A005266284662577010870020418020300103247TLLYX0J5Y214AXYHZE75IU75204490053034185802LA5903APB6009Vientiane630479CB",
+    "amount" : 0,
+    "iin" : "70020418",
+    "countryCode" : "LA",
+    "aid" : "A005266284662577",
+    "purpose" : "",
+    "receiverId" : "7TLLYX0J5Y214AXYHZE75IU7",
+    "username" : "00000241",
+    "member" : "APB",
+    "ccy" : "LAK",
+    "status" : true,
+    "pfi" : "01",
+    "accountName" : "SOMPASONG PHONGPHICHID",
+    "city" : "Vientiane",
+    "createAt" : 1660237200000,
+    "pim" : "11",
+    "id" : 2,
+    "accountNumber" : "0000100100000271",
+    "ccyCode" : "418",
+    "paymentType" : "001"
+  }
+}
+2026-01-27 09:21:29.328  INFO [MOBILE_BANKING_APP,81a20689d1290af9,81a20689d1290af9] 93204 --- [http-nio-0.0.0.0-8081-exec-7] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = springfox.documentation.swagger.web.UiConfiguration@7968b528
+2026-01-27 09:21:29.339  INFO [MOBILE_BANKING_APP,e83c89876c7906ce,e83c89876c7906ce] 93204 --- [http-nio-0.0.0.0-8081-exec-4] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = springfox.documentation.swagger.web.SecurityConfiguration@2382be34
+2026-01-27 09:21:29.352  INFO [MOBILE_BANKING_APP,d57d90532fccea2b,d57d90532fccea2b] 93204 --- [http-nio-0.0.0.0-8081-exec-9] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = [springfox.documentation.swagger.web.SwaggerResource@383c35cd]
+2026-01-27 09:21:29.393  INFO [MOBILE_BANKING_APP,763747ff16a9a5f2,763747ff16a9a5f2] 93204 --- [http-nio-0.0.0.0-8081-exec-10] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = springfox.documentation.spring.web.json.Json@2fb2c43d
+2026-01-27 09:21:31.904  INFO [MOBILE_BANKING_APP,edfd92a97e565eb4,edfd92a97e565eb4] 93204 --- [http-nio-0.0.0.0-8081-exec-2] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = springfox.documentation.spring.web.json.Json@63f29f26
+2026-01-27 09:21:41.496  INFO [MOBILE_BANKING_APP,053b21056ecdbbe5,053b21056ecdbbe5] 93204 --- [http-nio-0.0.0.0-8081-exec-1] c.l.a.m.controller.QRController          : GET /api/v1/qr/dynamic/all/paginated?page=0&size=10
+2026-01-27 09:21:41.500  INFO [MOBILE_BANKING_APP,053b21056ecdbbe5,053b21056ecdbbe5] 93204 --- [http-nio-0.0.0.0-8081-exec-1] c.l.a.m.services.Impl.QRServiceImpl      : Fetching Dynamic QR codes with pagination - page: 0, size: 10
+2026-01-27 09:21:41.513  INFO [MOBILE_BANKING_APP,053b21056ecdbbe5,053b21056ecdbbe5] 93204 --- [http-nio-0.0.0.0-8081-exec-1] c.l.a.m.services.Impl.QRServiceImpl      : Successfully fetched 10 Dynamic QR codes with pagination
+2026-01-27 09:21:41.517  INFO [MOBILE_BANKING_APP,053b21056ecdbbe5,053b21056ecdbbe5] 93204 --- [http-nio-0.0.0.0-8081-exec-1] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = 
+2026-01-27 09:21:54.919  INFO [MOBILE_BANKING_APP,12ffb07c0a1d02d0,12ffb07c0a1d02d0] 93204 --- [http-nio-0.0.0.0-8081-exec-5] c.l.a.m.controller.QRController          : GET /api/v1/qr/customer/profile/33 with langCode=lo
+2026-01-27 09:21:54.927 DEBUG [MOBILE_BANKING_APP,12ffb07c0a1d02d0,12ffb07c0a1d02d0] 93204 --- [http-nio-0.0.0.0-8081-exec-5] c.l.a.m.services.Impl.QRServiceImpl      : Finding customer profile for customerId: 33 with langCode: lo
+2026-01-27 09:21:54.934  INFO [MOBILE_BANKING_APP,12ffb07c0a1d02d0,12ffb07c0a1d02d0] 93204 --- [http-nio-0.0.0.0-8081-exec-5] c.l.a.m.services.Impl.QRServiceImpl      : Successfully found customer profile for customerId: 33
+2026-01-27 09:21:54.939  INFO [MOBILE_BANKING_APP,12ffb07c0a1d02d0,12ffb07c0a1d02d0] 93204 --- [http-nio-0.0.0.0-8081-exec-5] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = {
+  "header" : {
+    "timestamp" : "01-27-2026 09:21:54",
+    "code" : "0000",
+    "message" : "Successfully",
+    "status" : "01",
+    "traceId" : "12ffb07c0a1d02d0"
+  },
+  "body" : {
+    "rfDocTypeId" : 1,
+    "shortVideo" : "files-storage/video/0000000033/20251218_44735c6ab0e74841a414e34ab7bab83d_REC7734616355432779656.mp4",
+    "rfDocPhoto1" : "files-storage/files/0000000033/20251218_a7d97a89d4a94a52bdeb0460708b1606_1766049873.jpg",
+    "profilePhoto" : "files-storage/files/0000000033/20251218_5c3382c492654a37983bbad7794d7869_image_cropper_1766049923704.png",
+    "customerId" : 33,
+    "rfDocPhoto2" : "files-storage/files/0000000033/20251218_ed2c6a2c731f4533b9aaf1a7c3afd1a6_image_cropper_1766049923704.png",
+    "rfDocTypeName" : "ບັດປະຈຳຕົວ",
+    "customerProfileId" : 3641,
+    "username" : "0000000033",
+    "rfDocNo" : "100147594"
+  }
+}
+2026-01-27 09:45:50.880  INFO [MOBILE_BANKING_APP,2b2e569e68d95654,2b2e569e68d95654] 93204 --- [http-nio-0.0.0.0-8081-exec-10] c.l.a.m.controller.QRController          : GET /api/v1/qr/customer/profile/33 with langCode=eng
+2026-01-27 09:45:50.885 DEBUG [MOBILE_BANKING_APP,2b2e569e68d95654,2b2e569e68d95654] 93204 --- [http-nio-0.0.0.0-8081-exec-10] c.l.a.m.services.Impl.QRServiceImpl      : Finding customer profile for customerId: 33 with langCode: eng
+2026-01-27 09:45:50.889  INFO [MOBILE_BANKING_APP,2b2e569e68d95654,2b2e569e68d95654] 93204 --- [http-nio-0.0.0.0-8081-exec-10] c.l.a.m.services.Impl.QRServiceImpl      : Customer profile not found for customerId: 33
+2026-01-27 09:45:50.893  INFO [MOBILE_BANKING_APP,2b2e569e68d95654,2b2e569e68d95654] 93204 --- [http-nio-0.0.0.0-8081-exec-10] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = {
+  "header" : {
+    "timestamp" : "01-27-2026 09:45:50",
+    "code" : "4004",
+    "message" : "Customer profile not found for customerId: 33",
+    "status" : "04",
+    "traceId" : "2b2e569e68d95654"
+  },
+  "body" : null
+}
+2026-01-27 09:45:57.991  INFO [MOBILE_BANKING_APP,bceb9ceb8975c741,bceb9ceb8975c741] 93204 --- [http-nio-0.0.0.0-8081-exec-2] c.l.a.m.controller.QRController          : GET /api/v1/qr/customer/profile/33 with langCode=en
+2026-01-27 09:45:57.993 DEBUG [MOBILE_BANKING_APP,bceb9ceb8975c741,bceb9ceb8975c741] 93204 --- [http-nio-0.0.0.0-8081-exec-2] c.l.a.m.services.Impl.QRServiceImpl      : Finding customer profile for customerId: 33 with langCode: en
+2026-01-27 09:45:57.996  INFO [MOBILE_BANKING_APP,bceb9ceb8975c741,bceb9ceb8975c741] 93204 --- [http-nio-0.0.0.0-8081-exec-2] c.l.a.m.services.Impl.QRServiceImpl      : Successfully found customer profile for customerId: 33
+2026-01-27 09:45:57.998  INFO [MOBILE_BANKING_APP,bceb9ceb8975c741,bceb9ceb8975c741] 93204 --- [http-nio-0.0.0.0-8081-exec-2] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = {
+  "header" : {
+    "timestamp" : "01-27-2026 09:45:57",
+    "code" : "0000",
+    "message" : "Successfully",
+    "status" : "01",
+    "traceId" : "bceb9ceb8975c741"
+  },
+  "body" : {
+    "rfDocTypeId" : 1,
+    "shortVideo" : "files-storage/video/0000000033/20251218_44735c6ab0e74841a414e34ab7bab83d_REC7734616355432779656.mp4",
+    "rfDocPhoto1" : "files-storage/files/0000000033/20251218_a7d97a89d4a94a52bdeb0460708b1606_1766049873.jpg",
+    "profilePhoto" : "files-storage/files/0000000033/20251218_5c3382c492654a37983bbad7794d7869_image_cropper_1766049923704.png",
+    "customerId" : 33,
+    "rfDocTypeName" : "ID Card",
+    "rfDocPhoto2" : "files-storage/files/0000000033/20251218_ed2c6a2c731f4533b9aaf1a7c3afd1a6_image_cropper_1766049923704.png",
+    "customerProfileId" : 3641,
+    "username" : "0000000033",
+    "rfDocNo" : "100147594"
+  }
+}
+2026-01-27 09:51:27.801  INFO [MOBILE_BANKING_APP,,] 93204 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-01-27 09:51:27.803  INFO [MOBILE_BANKING_APP,,] 93204 --- [Thread-5] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-27 09:51:27.805  INFO [MOBILE_BANKING_APP,,] 93204 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-01-27 09:51:27.805  INFO [MOBILE_BANKING_APP,,] 93204 --- [Thread-5] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-01-27 09:51:27.806  INFO [MOBILE_BANKING_APP,,] 93204 --- [Thread-5] o.a.c.c.C.[.[localhost].[/api/v1/qr]     : Destroying Spring FrameworkServlet 'dispatcherServlet'
+2026-01-27 09:51:27.817  INFO [MOBILE_BANKING_APP,,] 93204 --- [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-27 09:51:27.820  INFO [MOBILE_BANKING_APP,,] 93204 --- [Thread-5] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown initiated...
+2026-01-27 09:51:27.825  INFO [MOBILE_BANKING_APP,,] 93204 --- [Thread-5] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown completed.
+2026-01-27 09:51:32.912  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Starting CntMobileServiceApplication using Java 17.0.17 on Macs-Mac-Studio.local with PID 93204 (/Users/macosapbdev/Desktop/Test/1.1. Mobile Service/target/classes started by macosapbdev in /Users/macosapbdev/Desktop/Test/1.1. Mobile Service)
+2026-01-27 09:51:32.912 DEBUG [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Running with Spring Boot v2.7.17, Spring v5.3.30
+2026-01-27 09:51:32.912  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : The following 1 profile is active: "dev"
+2026-01-27 09:51:33.103  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-27 09:51:33.112  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 8 ms. Found 5 JPA repository interfaces.
+2026-01-27 09:51:33.178  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=f43a8f53-0ee8-3323-88e0-f2751eaef3be
+2026-01-27 09:51:33.287  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2026-01-27 09:51:33.288  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-27 09:51:33.288  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2026-01-27 09:51:33.296  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] o.a.c.c.C.[.[localhost].[/api/v1/qr]     : Initializing Spring embedded WebApplicationContext
+2026-01-27 09:51:33.296  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 382 ms
+2026-01-27 09:51:33.539  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-27 09:51:33.541  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Starting...
+2026-01-27 09:51:33.546  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Start completed.
+2026-01-27 09:51:33.547  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MariaDBDialect
+2026-01-27 09:51:33.640  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-01-27 09:51:33.641  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-27 09:51:34.093  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-01-27 09:51:34.291  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-01-27 09:51:34.471  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@32a23cea, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@66bbef52, org.springframework.security.web.context.SecurityContextPersistenceFilter@5ef296c2, org.springframework.security.web.header.HeaderWriterFilter@8eed265, org.springframework.web.filter.CorsFilter@4ec1653f, org.springframework.security.web.authentication.logout.LogoutFilter@383514c3, org.springframework.security.oauth2.provider.authentication.OAuth2AuthenticationProcessingFilter@2aea12e6, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@14ade623, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@fc91f92, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@d304063, org.springframework.security.web.session.SessionManagementFilter@60260554, org.springframework.security.web.access.ExceptionTranslationFilter@6bff50b, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@37c0eb8c]
+2026-01-27 09:51:34.475  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@ebc4ae2, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4ffcadcf, org.springframework.security.web.context.SecurityContextPersistenceFilter@6e8f6ebe, org.springframework.security.web.header.HeaderWriterFilter@4036ba1c, org.springframework.security.web.authentication.logout.LogoutFilter@2f335c3a, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4dbf7562, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@382cd093, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@27c2974c, org.springframework.security.web.session.SessionManagementFilter@216472cd, org.springframework.security.web.access.ExceptionTranslationFilter@5dbfc588, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@40fdcf57]
+2026-01-27 09:51:34.524  WARN [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] s.o.SpringCloudSecurityAutoConfiguration : All Spring Cloud Security modules and starters are deprecated. They will be moved to individual projects in the next major release.
+2026-01-27 09:51:34.574  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path '/api/v1/qr'
+2026-01-27 09:51:34.619  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Started CntMobileServiceApplication in 6.738 seconds (JVM running for 2531.407)
+2026-01-27 09:51:34.620  INFO [MOBILE_BANKING_APP,,] 93204 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-01-27 09:57:32.727  INFO [MOBILE_BANKING_APP,,] 93204 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-27 09:57:32.729  INFO [MOBILE_BANKING_APP,,] 93204 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-01-27 09:57:32.734  INFO [MOBILE_BANKING_APP,,] 93204 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-27 09:57:32.735  INFO [MOBILE_BANKING_APP,,] 93204 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown initiated...
+2026-01-27 09:57:32.741  INFO [MOBILE_BANKING_APP,,] 93204 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown completed.
+2026-01-27 10:07:55.529  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Starting CntMobileServiceApplication using Java 17.0.17 on Macs-Mac-Studio.local with PID 1897 (/Users/macosapbdev/Desktop/Test/1.1. Mobile Service/target/classes started by macosapbdev in /Users/macosapbdev/Desktop/Test/1.1. Mobile Service)
+2026-01-27 10:07:55.530 DEBUG [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Running with Spring Boot v2.7.17, Spring v5.3.30
+2026-01-27 10:07:55.530  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : The following 1 profile is active: "dev"
+2026-01-27 10:07:55.552  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in /Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-core/2.3.0.1/jaxb-core-2.3.0.1.jar referenced one or more files that do not exist: file:/Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-core/2.3.0.1/jaxb-api.jar
+2026-01-27 10:07:55.552  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in /Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/jaxb-impl-2.3.1.jar referenced one or more files that do not exist: file:/Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/jaxb-runtime-2.3.1.jar,file:/Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/txw2-2.3.1.jar,file:/Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/istack-commons-runtime-3.0.7.jar,file:/Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/stax-ex-1.8.jar,file:/Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/FastInfoset-1.2.15.jar,file:/Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/javax.activation-api-1.2.0.jar
+2026-01-27 10:07:55.552  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-27 10:07:55.552  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-01-27 10:07:56.039  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Starting CntMobileServiceApplication using Java 17.0.17 on Macs-Mac-Studio.local with PID 1899 (/Users/macosapbdev/Desktop/Test/1.1. Mobile Service/target/classes started by macosapbdev in /Users/macosapbdev/Desktop/Test/1.1. Mobile Service)
+2026-01-27 10:07:56.040 DEBUG [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Running with Spring Boot v2.7.17, Spring v5.3.30
+2026-01-27 10:07:56.040  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : The following 1 profile is active: "dev"
+2026-01-27 10:07:56.057  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in /Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-core/2.3.0.1/jaxb-core-2.3.0.1.jar referenced one or more files that do not exist: file:/Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-core/2.3.0.1/jaxb-api.jar
+2026-01-27 10:07:56.057  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in /Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/jaxb-impl-2.3.1.jar referenced one or more files that do not exist: file:/Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/jaxb-runtime-2.3.1.jar,file:/Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/txw2-2.3.1.jar,file:/Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/istack-commons-runtime-3.0.7.jar,file:/Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/stax-ex-1.8.jar,file:/Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/FastInfoset-1.2.15.jar,file:/Users/macosapbdev/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.1/javax.activation-api-1.2.0.jar
+2026-01-27 10:07:56.057  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-27 10:07:56.057  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-01-27 10:07:56.146  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-27 10:07:56.183  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 33 ms. Found 5 JPA repository interfaces.
+2026-01-27 10:07:56.357  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=f43a8f53-0ee8-3323-88e0-f2751eaef3be
+2026-01-27 10:07:56.603  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-27 10:07:56.632  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 25 ms. Found 5 JPA repository interfaces.
+2026-01-27 10:07:56.797  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=f43a8f53-0ee8-3323-88e0-f2751eaef3be
+2026-01-27 10:07:56.820  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2026-01-27 10:07:56.825  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-27 10:07:56.826  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2026-01-27 10:07:56.869  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.a.c.c.C.[.[localhost].[/api/v1/qr]     : Initializing Spring embedded WebApplicationContext
+2026-01-27 10:07:56.869  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1316 ms
+2026-01-27 10:07:57.238  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2026-01-27 10:07:57.242  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-27 10:07:57.242  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2026-01-27 10:07:57.280  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] o.a.c.c.C.[.[localhost].[/api/v1/qr]     : Initializing Spring embedded WebApplicationContext
+2026-01-27 10:07:57.281  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1224 ms
+2026-01-27 10:07:57.320  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-27 10:07:57.349  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-01-27 10:07:57.428  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-01-27 10:07:57.485  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Starting...
+2026-01-27 10:07:57.523  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Start completed.
+2026-01-27 10:07:57.533  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MariaDBDialect
+2026-01-27 10:07:57.723  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-27 10:07:57.746  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.15.Final
+2026-01-27 10:07:57.815  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-01-27 10:07:57.862  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Starting...
+2026-01-27 10:07:57.893  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Start completed.
+2026-01-27 10:07:57.900  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MariaDBDialect
+2026-01-27 10:07:57.949  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-01-27 10:07:57.956  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-27 10:07:58.296  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-01-27 10:07:58.302  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-27 10:07:58.758  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-01-27 10:07:59.040  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-01-27 10:07:59.079  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-01-27 10:07:59.358  WARN [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-01-27 10:07:59.382  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@2c166e91, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@7b0ba350, org.springframework.security.web.context.SecurityContextPersistenceFilter@345352b5, org.springframework.security.web.header.HeaderWriterFilter@22e554aa, org.springframework.web.filter.CorsFilter@205ec20b, org.springframework.security.web.authentication.logout.LogoutFilter@682d1041, org.springframework.security.oauth2.provider.authentication.OAuth2AuthenticationProcessingFilter@e4663ef, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@be548a2, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@9c1b3fd, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@74ddcdf7, org.springframework.security.web.session.SessionManagementFilter@72d2aeb7, org.springframework.security.web.access.ExceptionTranslationFilter@36f9aa4, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@67d1ca5d]
+2026-01-27 10:07:59.386  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@16d87688, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@73f92798, org.springframework.security.web.context.SecurityContextPersistenceFilter@7cfe9de1, org.springframework.security.web.header.HeaderWriterFilter@191a803b, org.springframework.security.web.authentication.logout.LogoutFilter@d2e337a, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1de3adb8, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@5035ed67, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@173cf7, org.springframework.security.web.session.SessionManagementFilter@3eed675e, org.springframework.security.web.access.ExceptionTranslationFilter@42247b15, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@4578ad14]
+2026-01-27 10:07:59.454  WARN [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] s.o.SpringCloudSecurityAutoConfiguration : All Spring Cloud Security modules and starters are deprecated. They will be moved to individual projects in the next major release.
+2026-01-27 10:07:59.535  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path '/api/v1/qr'
+2026-01-27 10:07:59.665  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Started CntMobileServiceApplication in 4.306 seconds (JVM running for 9.665)
+2026-01-27 10:07:59.680  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@7e276a6, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@73d6b57b, org.springframework.security.web.context.SecurityContextPersistenceFilter@d800e0e, org.springframework.security.web.header.HeaderWriterFilter@3b6eef7f, org.springframework.web.filter.CorsFilter@5c506755, org.springframework.security.web.authentication.logout.LogoutFilter@360157bd, org.springframework.security.oauth2.provider.authentication.OAuth2AuthenticationProcessingFilter@324c1a5c, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@7e8fdf6a, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@75c4236d, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@67c9c337, org.springframework.security.web.session.SessionManagementFilter@2cbd8fc8, org.springframework.security.web.access.ExceptionTranslationFilter@8639144, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@2d40bd93]
+2026-01-27 10:07:59.684  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@62d65dc8, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@6f5a53bb, org.springframework.security.web.context.SecurityContextPersistenceFilter@38ce58fb, org.springframework.security.web.header.HeaderWriterFilter@471f716d, org.springframework.security.web.authentication.logout.LogoutFilter@41464d3d, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@340bb7b0, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@8233c45, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@5f116a10, org.springframework.security.web.session.SessionManagementFilter@43c81dba, org.springframework.security.web.access.ExceptionTranslationFilter@3906a9e3, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@78d9cde3]
+2026-01-27 10:07:59.752  WARN [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] s.o.SpringCloudSecurityAutoConfiguration : All Spring Cloud Security modules and starters are deprecated. They will be moved to individual projects in the next major release.
+2026-01-27 10:07:59.825  WARN [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'; nested exception is org.springframework.boot.web.server.PortInUseException: Port 8081 is already in use
+2026-01-27 10:07:59.831  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-27 10:07:59.834  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown initiated...
+2026-01-27 10:07:59.841  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown completed.
+2026-01-27 10:07:59.843  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-01-27 10:07:59.855  INFO [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] ConditionEvaluationReportLoggingListener : 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-01-27 10:07:59.865 ERROR [MOBILE_BANKING_APP,,] 1899 --- [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8081 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
+
+2026-01-27 10:07:59.923  INFO [MOBILE_BANKING_APP,,] 1897 --- [RMI TCP Connection(4)-10.2.6.177] o.a.c.c.C.[.[localhost].[/api/v1/qr]     : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-27 10:07:59.923  INFO [MOBILE_BANKING_APP,,] 1897 --- [RMI TCP Connection(4)-10.2.6.177] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-01-27 10:07:59.924  INFO [MOBILE_BANKING_APP,,] 1897 --- [RMI TCP Connection(4)-10.2.6.177] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-01-27 10:20:11.234  WARN [MOBILE_BANKING_APP,,] 1897 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=1m13s570ms).
+2026-01-27 10:22:21.303  INFO [MOBILE_BANKING_APP,9601a87d78f3570c,9601a87d78f3570c] 1897 --- [http-nio-0.0.0.0-8081-exec-7] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = springfox.documentation.swagger.web.UiConfiguration@eac79a3
+2026-01-27 10:22:21.315  INFO [MOBILE_BANKING_APP,29bb1a26d59e9bb7,29bb1a26d59e9bb7] 1897 --- [http-nio-0.0.0.0-8081-exec-9] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = springfox.documentation.swagger.web.SecurityConfiguration@7ff99f66
+2026-01-27 10:22:21.318  INFO [MOBILE_BANKING_APP,661fb1bd5677e4a3,661fb1bd5677e4a3] 1897 --- [http-nio-0.0.0.0-8081-exec-10] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = [springfox.documentation.swagger.web.SwaggerResource@f749b07]
+2026-01-27 10:22:21.385  INFO [MOBILE_BANKING_APP,bd27db81870560e5,bd27db81870560e5] 1897 --- [http-nio-0.0.0.0-8081-exec-1] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = springfox.documentation.spring.web.json.Json@1f6fc555
+2026-01-27 10:46:44.874  WARN [MOBILE_BANKING_APP,,] 1897 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=11m3s538ms).
+2026-01-27 10:50:01.310  WARN [MOBILE_BANKING_APP,,] 1897 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=1m46s409ms).
+2026-01-27 10:50:09.401  INFO [MOBILE_BANKING_APP,3a3c9a095db66a4d,3a3c9a095db66a4d] 1897 --- [http-nio-0.0.0.0-8081-exec-8] c.l.a.m.exceptions.ApiExceptionHandler   : Response body = springfox.documentation.spring.web.json.Json@255b4044
+2026-01-27 11:19:23.016  WARN [MOBILE_BANKING_APP,,] 1897 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=5m51s481ms).
+2026-01-27 11:36:04.590  WARN [MOBILE_BANKING_APP,,] 1897 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=15m41s562ms).
+2026-01-27 11:53:14.018  WARN [MOBILE_BANKING_APP,,] 1897 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m9s410ms).
+2026-01-27 12:09:21.878  WARN [MOBILE_BANKING_APP,,] 1897 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m7s859ms).
+2026-01-27 12:49:57.933  WARN [MOBILE_BANKING_APP,,] 1897 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=15m35s861ms).
+2026-01-27 13:11:37.422  WARN [MOBILE_BANKING_APP,,] 1897 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=16m9s424ms).
+2026-01-27 13:18:55.649  WARN [MOBILE_BANKING_APP,,] 1897 --- [SpringBootJPAHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : SpringBootJPAHikariCP - Thread starvation or clock leap detected (housekeeper delta=7m18s227ms).
+2026-01-27 13:55:25.718  INFO [MOBILE_BANKING_APP,,] 1897 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 81 class path changes (0 additions, 81 deletions, 0 modifications)
+2026-01-27 13:55:25.724  INFO [MOBILE_BANKING_APP,,] 1897 --- [Thread-5] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-27 13:55:25.726  INFO [MOBILE_BANKING_APP,,] 1897 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-01-27 13:55:25.727  INFO [MOBILE_BANKING_APP,,] 1897 --- [Thread-5] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-01-27 13:55:25.727  INFO [MOBILE_BANKING_APP,,] 1897 --- [Thread-5] o.a.c.c.C.[.[localhost].[/api/v1/qr]     : Destroying Spring FrameworkServlet 'dispatcherServlet'
+2026-01-27 13:55:25.740  INFO [MOBILE_BANKING_APP,,] 1897 --- [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-27 13:55:25.743  INFO [MOBILE_BANKING_APP,,] 1897 --- [Thread-5] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown initiated...
+2026-01-27 13:55:25.748  INFO [MOBILE_BANKING_APP,,] 1897 --- [Thread-5] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown completed.
+2026-01-27 13:55:41.625  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Starting CntMobileServiceApplication using Java 17.0.17 on Macs-Mac-Studio.local with PID 1897 (/Users/macosapbdev/Desktop/Test/1.1. Mobile Service/target/classes started by macosapbdev in /Users/macosapbdev/Desktop/Test/1.1. Mobile Service)
+2026-01-27 13:55:41.625 DEBUG [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Running with Spring Boot v2.7.17, Spring v5.3.30
+2026-01-27 13:55:41.625  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : The following 1 profile is active: "dev"
+2026-01-27 13:55:41.807  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-27 13:55:41.818  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10 ms. Found 5 JPA repository interfaces.
+2026-01-27 13:55:41.885  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=f43a8f53-0ee8-3323-88e0-f2751eaef3be
+2026-01-27 13:55:41.993  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2026-01-27 13:55:41.994  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-27 13:55:41.994  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2026-01-27 13:55:42.002  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.a.c.c.C.[.[localhost].[/api/v1/qr]     : Initializing Spring embedded WebApplicationContext
+2026-01-27 13:55:42.002  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 376 ms
+2026-01-27 13:55:42.244  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-27 13:55:42.246  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Starting...
+2026-01-27 13:55:42.253  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Start completed.
+2026-01-27 13:55:42.253  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MariaDBDialect
+2026-01-27 13:55:42.388  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-01-27 13:55:42.389  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-27 13:55:42.845  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-01-27 13:55:43.041  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-01-27 13:55:43.215  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@5cd216df, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@336070d2, org.springframework.security.web.context.SecurityContextPersistenceFilter@27997542, org.springframework.security.web.header.HeaderWriterFilter@490bb014, org.springframework.web.filter.CorsFilter@1ded4279, org.springframework.security.web.authentication.logout.LogoutFilter@7050488b, org.springframework.security.oauth2.provider.authentication.OAuth2AuthenticationProcessingFilter@3ff078a2, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1ce8e0df, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@389e223c, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1c3a93b3, org.springframework.security.web.session.SessionManagementFilter@6ae973f, org.springframework.security.web.access.ExceptionTranslationFilter@4128746e, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@6d85ef62]
+2026-01-27 13:55:43.219  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@698efed8, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@6fc6bda2, org.springframework.security.web.context.SecurityContextPersistenceFilter@23525d01, org.springframework.security.web.header.HeaderWriterFilter@1fa03b4c, org.springframework.security.web.authentication.logout.LogoutFilter@31aaed0f, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@6abd575c, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@74596b1c, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@73dc92a6, org.springframework.security.web.session.SessionManagementFilter@5f956333, org.springframework.security.web.access.ExceptionTranslationFilter@5fa2c08f, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@2b1c0410]
+2026-01-27 13:55:43.273  WARN [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] s.o.SpringCloudSecurityAutoConfiguration : All Spring Cloud Security modules and starters are deprecated. They will be moved to individual projects in the next major release.
+2026-01-27 13:55:43.325  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path '/api/v1/qr'
+2026-01-27 13:55:43.378  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Started CntMobileServiceApplication in 6.777 seconds (JVM running for 7556.129)
+2026-01-27 13:55:43.380  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-01-27 14:03:38.404  INFO [MOBILE_BANKING_APP,,] 1897 --- [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 81 class path changes (0 additions, 81 deletions, 0 modifications)
+2026-01-27 14:03:38.405  INFO [MOBILE_BANKING_APP,,] 1897 --- [Thread-9] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-27 14:03:38.406  INFO [MOBILE_BANKING_APP,,] 1897 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-01-27 14:03:38.407  INFO [MOBILE_BANKING_APP,,] 1897 --- [Thread-9] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-01-27 14:03:38.412  INFO [MOBILE_BANKING_APP,,] 1897 --- [Thread-9] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-27 14:03:38.414  INFO [MOBILE_BANKING_APP,,] 1897 --- [Thread-9] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown initiated...
+2026-01-27 14:03:38.419  INFO [MOBILE_BANKING_APP,,] 1897 --- [Thread-9] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown completed.
+2026-01-27 14:03:46.259  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Starting CntMobileServiceApplication using Java 17.0.17 on Macs-Mac-Studio.local with PID 1897 (/Users/macosapbdev/Desktop/Test/1.1. Mobile Service/target/classes started by macosapbdev in /Users/macosapbdev/Desktop/Test/1.1. Mobile Service)
+2026-01-27 14:03:46.259 DEBUG [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : Running with Spring Boot v2.7.17, Spring v5.3.30
+2026-01-27 14:03:46.259  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] c.l.a.m.CntMobileServiceApplication      : The following 1 profile is active: "dev"
+2026-01-27 14:03:46.416  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-27 14:03:46.429  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 12 ms. Found 5 JPA repository interfaces.
+2026-01-27 14:03:46.490  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=33f2594e-bbff-34cc-87d6-0fd739be3fa0
+2026-01-27 14:03:46.581  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8081 (http)
+2026-01-27 14:03:46.581  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-27 14:03:46.581  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.82]
+2026-01-27 14:03:46.592  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.a.c.c.C.[.[localhost].[/api/v1/qr]     : Initializing Spring embedded WebApplicationContext
+2026-01-27 14:03:46.592  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 332 ms
+2026-01-27 14:03:46.820  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-27 14:03:46.822  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Starting...
+2026-01-27 14:03:46.827  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Start completed.
+2026-01-27 14:03:46.827  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MariaDBDialect
+2026-01-27 14:03:46.958  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-01-27 14:03:46.958  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-27 14:03:47.122  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-01-27 14:03:47.254  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-01-27 14:03:47.360  WARN [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: f18246cc-0d6a-46e3-a21a-b0f91c3b1509
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-01-27 14:03:47.397  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@4b668d7b, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@2841302d, org.springframework.security.web.context.SecurityContextPersistenceFilter@3ffa42e1, org.springframework.security.web.header.HeaderWriterFilter@84c714e, org.springframework.web.filter.CorsFilter@7618e82a, org.springframework.security.web.csrf.CsrfFilter@6c3e959f, org.springframework.security.web.authentication.logout.LogoutFilter@41194d11, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@3a8e2e8, org.springframework.security.web.authentication.ui.DefaultLoginPageGeneratingFilter@1254864, org.springframework.security.web.authentication.ui.DefaultLogoutPageGeneratingFilter@52ed50b9, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@3124d1d9, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@12c6174d, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@171b3b59, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@2d9f02ca, org.springframework.security.web.session.SessionManagementFilter@7ee15f01, org.springframework.security.web.access.ExceptionTranslationFilter@1a904bcf, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@5c22d5f]
+2026-01-27 14:03:47.592  WARN [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] s.o.SpringCloudSecurityAutoConfiguration : All Spring Cloud Security modules and starters are deprecated. They will be moved to individual projects in the next major release.
+2026-01-27 14:03:47.634  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8081 (http) with context path '/api/v1/qr'
+2026-01-27 14:03:47.637  WARN [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'documentationPluginsBootstrapper'; nested exception is java.lang.NullPointerException: Cannot invoke "org.springframework.web.servlet.mvc.condition.PatternsRequestCondition.getPatterns()" because "this.condition" is null
+2026-01-27 14:03:47.640  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-27 14:03:47.641  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown initiated...
+2026-01-27 14:03:47.649  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] com.zaxxer.hikari.HikariDataSource       : SpringBootJPAHikariCP - Shutdown completed.
+2026-01-27 14:03:47.650  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-01-27 14:03:47.658  INFO [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] ConditionEvaluationReportLoggingListener : 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2026-01-27 14:03:47.660 ERROR [MOBILE_BANKING_APP,,] 1897 --- [restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.context.ApplicationContextException: Failed to start bean 'documentationPluginsBootstrapper'; nested exception is java.lang.NullPointerException: Cannot invoke "org.springframework.web.servlet.mvc.condition.PatternsRequestCondition.getPatterns()" because "this.condition" is null
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStart(DefaultLifecycleProcessor.java:182)
+	at org.springframework.context.support.DefaultLifecycleProcessor.access$200(DefaultLifecycleProcessor.java:54)
+	at org.springframework.context.support.DefaultLifecycleProcessor$LifecycleGroup.start(DefaultLifecycleProcessor.java:357)
+	at java.base/java.lang.Iterable.forEach(Iterable.java:75)
+	at org.springframework.context.support.DefaultLifecycleProcessor.startBeans(DefaultLifecycleProcessor.java:156)
+	at org.springframework.context.support.DefaultLifecycleProcessor.onRefresh(DefaultLifecycleProcessor.java:124)
+	at org.springframework.context.support.AbstractApplicationContext.finishRefresh(AbstractApplicationContext.java:938)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:586)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:147)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:732)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:409)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:308)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1300)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1289)
+	at com.la.apb.mobileservice.CntMobileServiceApplication.main(CntMobileServiceApplication.java:10)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+Caused by: java.lang.NullPointerException: Cannot invoke "org.springframework.web.servlet.mvc.condition.PatternsRequestCondition.getPatterns()" because "this.condition" is null
+	at springfox.documentation.spring.web.WebMvcPatternsRequestConditionWrapper.getPatterns(WebMvcPatternsRequestConditionWrapper.java:56)
+	at springfox.documentation.RequestHandler.sortedPaths(RequestHandler.java:113)
+	at springfox.documentation.spi.service.contexts.Orderings.lambda$byPatternsCondition$3(Orderings.java:89)
+	at java.base/java.util.Comparator.lambda$comparing$77a9974f$1(Comparator.java:473)
+	at java.base/java.util.TimSort.countRunAndMakeAscending(TimSort.java:355)
+	at java.base/java.util.TimSort.sort(TimSort.java:220)
+	at java.base/java.util.Arrays.sort(Arrays.java:1307)
+	at java.base/java.util.ArrayList.sort(ArrayList.java:1721)
+	at java.base/java.util.stream.SortedOps$RefSortingSink.end(SortedOps.java:392)
+	at java.base/java.util.stream.Sink$ChainedReference.end(Sink.java:258)
+	at java.base/java.util.stream.Sink$ChainedReference.end(Sink.java:258)
+	at java.base/java.util.stream.Sink$ChainedReference.end(Sink.java:258)
+	at java.base/java.util.stream.Sink$ChainedReference.end(Sink.java:258)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:510)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+	at springfox.documentation.spring.web.plugins.WebMvcRequestHandlerProvider.requestHandlers(WebMvcRequestHandlerProvider.java:81)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1625)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+	at springfox.documentation.spring.web.plugins.AbstractDocumentationPluginsBootstrapper.withDefaults(AbstractDocumentationPluginsBootstrapper.java:107)
+	at springfox.documentation.spring.web.plugins.AbstractDocumentationPluginsBootstrapper.buildContext(AbstractDocumentationPluginsBootstrapper.java:91)
+	at springfox.documentation.spring.web.plugins.AbstractDocumentationPluginsBootstrapper.bootstrapDocumentationPlugins(AbstractDocumentationPluginsBootstrapper.java:82)
+	at springfox.documentation.spring.web.plugins.DocumentationPluginsBootstrapper.start(DocumentationPluginsBootstrapper.java:100)
+	at org.springframework.context.support.DefaultLifecycleProcessor.doStart(DefaultLifecycleProcessor.java:179)
+	... 19 common frames omitted
+
