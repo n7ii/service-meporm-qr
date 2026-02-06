@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.*;
 import javax.validation.Valid;
 
 @RestController
-@RequestMapping("ldb/")
+//@RequestMapping("ldb/")
 @RequiredArgsConstructor
 public class LDBController {
 

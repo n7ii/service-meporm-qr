@@ -405,7 +405,9 @@ public class QRServiceImpl implements QRService {
     @Override
     public Map<String, Object> findCustomerProfile(Long customerId, String langCode) {
         log.debug("Finding customer profile for customerId: {} with langCode: {}", customerId, langCode);
+        log.info("Finding customer profile for customerId: {}", customerId);
         return customerProfileRepository.findCustomerProfileByCustomerId(customerId, langCode);
+
     }
 
     @Override

@@ -11,8 +11,6 @@ import lombok.EqualsAndHashCode;
 import java.io.Serial;
 import java.io.Serializable;
 
-
-
 @Data
 @JsonPropertyOrder({
         "header",
@@ -24,10 +22,8 @@ public class ResultRes<T> implements Serializable {
     @Serial
     private static final long serialVersionUID = 1L;
 
-
     @JsonProperty("header")
     private HeaderRes header;
-
 
     @JsonProperty("body")
     private T body;
